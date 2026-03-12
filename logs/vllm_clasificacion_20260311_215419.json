@@ -1,0 +1,959 @@
+{
+  "generated_at": "2026-03-11T22:44:02+00:00",
+  "list_file": "/home/user/ingesta/informe-ingestas/LISTA_INGESTA_DIRECTORIOS_FULL.md",
+  "duplicates_skipped": 0,
+  "contracts": [
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_463_2021_CT_ANH_UPTC",
+      "contract_name": "ORGANIZADO_463_2021_CT_ANH_UPTC",
+      "contract_id": "463_2021",
+      "contract_type": "CT",
+      "operator": "UPTC",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UPTC",
+      "tier": 1,
+      "counts": {
+        "content_md": 787,
+        "metadata_json": 787,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 1
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Sondeo de Mercado": 0,
+          "10-Tabla Economica del Proyecto": 0,
+          "11-Personal Minimo": 0,
+          "12-Planilla Remision de Documentos": 0,
+          "13-Propuesta UDEC": 0,
+          "14-Propuesta UPTC": 0,
+          "15-Propuesta UPTC Ajustada": 0,
+          "16-Propuesta UCALDAS": 0,
+          "17-Secop": 0,
+          "18-Formato de Inclusion en el PAA": 0,
+          "19-Viabilidad Juridica": 0,
+          "2-Matriz de Riesgos": 0,
+          "20-Resolucion de Adjudicacion": 0,
+          "21-Contrato": 0,
+          "22-Documentos del Contrato": 0,
+          "23-Acta de Inicio": 0,
+          "24-Designacion de Supervisor": 0,
+          "25-Designacion de Coordinador": 0,
+          "26-Informes de Supervision": 0,
+          "27-Facturacion": 0,
+          "28-Otrosi": 0,
+          "29-Comunicaciones": 0,
+          "3-Inexistencia de Personal": 0,
+          "30-Actas de Supervision": 0,
+          "31-Acta de Recibo a Satisfaccion": 0,
+          "32-Acta de Terminacion": 0,
+          "33-Constancia de Cierre": 0,
+          "34-Acta de Liquidacion": 0,
+          "4-Estudios Previos": 0,
+          "5-Eset Radicado": 0,
+          "6-Cdp": 0,
+          "7-Comite de Contratacion": 0,
+          "8-Rp": 0,
+          "9-Solicitud Modificacion Linea": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_name": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_id": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_type": "",
+      "operator": "2013",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:ASSET_DB",
+      "tier": 1,
+      "counts": {
+        "content_md": 4,
+        "metadata_json": 4,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      },
+      "adm_structure": {
+        "has_adm": false,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {}
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "contract_name": "ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "contract_id": "314_2015",
+      "contract_type": "CT",
+      "operator": "UTINTERV",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:UTINTERV",
+      "tier": 1,
+      "counts": {
+        "content_md": 217,
+        "metadata_json": 217,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Pliego de Condiciones": 0,
+          "10-Acta de Terminacion": 0,
+          "11-Acta de Liquidación": 0,
+          "2-Ofertas ANH-LP-01-2018": 0,
+          "3-Contrato": 0,
+          "4-Delegación Supervisión": 0,
+          "5-Informes de Supervisión": 0,
+          "5-Otrosi": 0,
+          "6-Jurídico": 0,
+          "7-Facturas": 0,
+          "8-Soportes 314_OCI": 0,
+          "9-Balances": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "contract_name": "ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "contract_id": "074_2005",
+      "contract_type": "CT",
+      "operator": "CARSON",
+      "exists": true,
+      "domain": "onshore_geophysics",
+      "domain_reason": "keyword:CARSON",
+      "tier": 1,
+      "counts": {
+        "content_md": 137,
+        "metadata_json": 137,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 29
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Estudio de Conveniencia y Oportunidad": 0,
+          "2-Especificaciones Tecnicas": 0,
+          "3-Contrato": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_169_2012_CT_ANH_COGS",
+      "contract_name": "ORGANIZADO_169_2012_CT_ANH_COGS",
+      "contract_id": "169_2012",
+      "contract_type": "CT",
+      "operator": "COGS",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:COGS",
+      "tier": 1,
+      "counts": {
+        "content_md": 1257,
+        "metadata_json": 1257,
+        "gis_files": 0,
+        "well_log_md": 12,
+        "plain_md": 2
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Contrato": 0,
+          "2-Otrosi": 0,
+          "3-Declaracion de Incumplimiento": 0,
+          "4-Recurso de Reposicion": 0,
+          "5-Acta de Liquidacion": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/GIS",
+      "contract_name": "GIS",
+      "contract_id": "GIS",
+      "contract_type": "",
+      "operator": "",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 5,
+        "metadata_json": 5,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 7
+      },
+      "adm_structure": {
+        "has_adm": false,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {}
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/CBM",
+      "contract_name": "CBM",
+      "contract_id": "CBM",
+      "contract_type": "",
+      "operator": "",
+      "exists": true,
+      "domain": "well_drilling",
+      "domain_reason": "keyword:CBM",
+      "tier": 1,
+      "counts": {
+        "content_md": 733,
+        "metadata_json": 733,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 6
+      },
+      "adm_structure": {
+        "has_adm": false,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {}
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_315_2012_CT_ANH_SUNGEMINI",
+      "contract_name": "ORGANIZADO_315_2012_CT_ANH_SUNGEMINI",
+      "contract_id": "315_2012",
+      "contract_type": "CT",
+      "operator": "SUNGEMINI",
+      "exists": false,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      },
+      "adm_structure": {
+        "has_adm": false
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "contract_name": "ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "contract_id": "2062057_2006",
+      "contract_type": "",
+      "operator": "FONADE",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:FONADE",
+      "tier": 1,
+      "counts": {
+        "content_md": 606,
+        "metadata_json": 606,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Contrato": 0,
+          "2-Otrosi": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "contract_name": "ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "contract_id": "014_2010",
+      "contract_type": "",
+      "operator": "EAFIT",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:EAFIT",
+      "tier": 1,
+      "counts": {
+        "content_md": 392,
+        "metadata_json": 392,
+        "gis_files": 0,
+        "well_log_md": 38,
+        "plain_md": 0
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Estudio de Mercado": 0,
+          "2-Viabilidad Juridica": 0,
+          "3-Eset": 0,
+          "4-Contrato": 0,
+          "5-Designacion de Supervisor": 0,
+          "6-Informe de Supervision": 0,
+          "7-Balances": 0,
+          "8-Paz y Salvo": 0,
+          "9-Acta de Liquidacion": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "contract_name": "ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "contract_id": "2072122_2007",
+      "contract_type": "",
+      "operator": "FONADE",
+      "exists": true,
+      "domain": "seismic_acquisition",
+      "domain_reason": "keyword:G2SEISMIC",
+      "tier": 1,
+      "counts": {
+        "content_md": 7829,
+        "metadata_json": 7829,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 424
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Contrato": 0,
+          "2-Otrosi": 0,
+          "3-Balances": 0,
+          "4-Comunicaciones": 0,
+          "6-Paz y Salvo": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "contract_name": "ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "contract_id": "431_2020",
+      "contract_type": "CTI",
+      "operator": "UCALDAS",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UCALDAS",
+      "tier": 1,
+      "counts": {
+        "content_md": 628,
+        "metadata_json": 628,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 84
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Sondeo de Mercado": 0,
+          "10-Delegacion de Supervision": 0,
+          "11-Acta de Inicio": 0,
+          "12-Informes de Supervision": 0,
+          "13-Otrosi": 0,
+          "14-Actas": 0,
+          "15-Aprobacion de Facturas": 0,
+          "16-Autorizacones de Pago": 0,
+          "17-Comunicaciones": 0,
+          "18-Acta de Terminacion": 0,
+          "19-Liquidacion": 0,
+          "2-Propuesta Tecnico Economica": 0,
+          "20-Acta de Liquidacion": 0,
+          "3-Cdp": 0,
+          "4-Rp": 0,
+          "5-Eset": 0,
+          "6-Documentos UDEC": 0,
+          "7-Poliza": 0,
+          "8-Viabilidad Juridica": 0,
+          "9-Contrato": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "contract_name": "ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "contract_id": "097_2005",
+      "contract_type": "CT",
+      "operator": "UTKPITALGEO",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UTKPITALGEO",
+      "tier": 1,
+      "counts": {
+        "content_md": 249,
+        "metadata_json": 249,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 111
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Contrato": 0,
+          "2-Balances": 0,
+          "3-Comunicaciones": 0,
+          "4-Paz y Salvo": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "contract_name": "ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "contract_id": "2101705_2010",
+      "contract_type": "",
+      "operator": "FONADE",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:FONADE",
+      "tier": 1,
+      "counts": {
+        "content_md": 2244,
+        "metadata_json": 2244,
+        "gis_files": 0,
+        "well_log_md": 262,
+        "plain_md": 24
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Especificaciones Tecnicas": 0,
+          "2-Pliego de Condiciones Definitivo": 0,
+          "3-Contrato": 0,
+          "4-Otrosi": 0,
+          "5-Balances": 0,
+          "6-Paz y Salvo": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/MULTICLIENTE_ABANICO_MAGDALENA",
+      "contract_name": "MULTICLIENTE_ABANICO_MAGDALENA",
+      "contract_id": "MULTICLIENTE",
+      "contract_type": "",
+      "operator": "",
+      "exists": true,
+      "domain": "seismic_acquisition",
+      "domain_reason": "keyword:MULTICLIENTE",
+      "tier": 1,
+      "counts": {
+        "content_md": 51,
+        "metadata_json": 51,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 57
+      },
+      "adm_structure": {
+        "has_adm": false,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {}
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "contract_name": "ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "contract_id": "058_2013",
+      "contract_type": "CVM",
+      "operator": "ECOPETROL",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:ECOPETROL",
+      "tier": 1,
+      "counts": {
+        "content_md": 21930,
+        "metadata_json": 21930,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 22
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Viabilidad Juridica": 0,
+          "10-Actas de Entrega de Informacion": 0,
+          "11-Solicitud Aplicacion Vigencias": 0,
+          "2-Eset": 0,
+          "3-Contrato": 0,
+          "4-Designacion Supervisor": 0,
+          "5-Informes de Supervision": 0,
+          "6-Solicitud Devolucion Documentos": 0,
+          "7-Devolucion Documentos": 0,
+          "8-Compromisos Convenios": 0,
+          "9-Comunicaciones": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "contract_name": "ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "contract_id": "203_2012",
+      "contract_type": "CT",
+      "operator": "UTEXPLORASUR",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UTEXPLORASUR",
+      "tier": 1,
+      "counts": {
+        "content_md": 16509,
+        "metadata_json": 16509,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 7943
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Contrato": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "contract_name": "ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "contract_id": "236_2021",
+      "contract_type": "CVM",
+      "operator": "SGC",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:SGC",
+      "tier": 1,
+      "counts": {
+        "content_md": 1123,
+        "metadata_json": 1123,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 177
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Estudios Previos": 0,
+          "10-Designacion de Supervisor": 0,
+          "11-Acta de Inicio": 0,
+          "12-Otrosi": 0,
+          "13-Informe Financiero": 0,
+          "14-Actas": 0,
+          "15-Autorizaciones de pago": 0,
+          "16-Comunicaciones": 0,
+          "17-Informes de Supervision": 0,
+          "18-Pagos": 0,
+          "19-Cobros SGC": 0,
+          "2-Inexistencia de Personal": 0,
+          "20-Terminacion": 0,
+          "21-Acta de Recibo a Satisfaccion": 0,
+          "22-Liquidacion": 0,
+          "3-Matriz de Riesgos": 0,
+          "4-Rp": 0,
+          "5-Eset": 0,
+          "6-Propuesta Tecnico Economica": 0,
+          "7-Viabilidad Juridica": 0,
+          "8-Resolucion": 0,
+          "9-Contrato": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014",
+      "contract_name": "ORGANIZADO_144_2014_CT_ANH_COSLIMH2014",
+      "contract_id": "144_2014",
+      "contract_type": "CT",
+      "operator": "COSLIMH2014",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 165052,
+        "metadata_json": 7146340,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 5
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          ".logs": 0,
+          ".state": 0,
+          "1-Especificaciones Tecnicas": 0,
+          "10-Entregas Parciales de Corazones a Litoteca": 0,
+          "11-solicitud Contraloría": 0,
+          "12-Proceso Sancionatorio": 0,
+          "13-Acta de Liquidacion": 0,
+          "2-Pliegos Definitivos": 0,
+          "3-Propuesta": 0,
+          "4-Cronograma": 0,
+          "5-Contrato": 0,
+          "6-Otrosi": 0,
+          "7-Balances": 0,
+          "8-Certificados de Pozos": 0,
+          "9-Informe de Verificacion de Contrato": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS",
+      "contract_name": "ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS",
+      "contract_id": "646_2023",
+      "contract_type": "CT",
+      "operator": "UTINFORSEIS",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 2447,
+        "metadata_json": 2447,
+        "gis_files": 0,
+        "well_log_md": 87,
+        "plain_md": 783
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Estudios Previos": 0,
+          "10-Contrato": 0,
+          "11-Designacion de Supervisor": 0,
+          "12-Acta de Inicio": 0,
+          "13-Comunicaciones": 0,
+          "14-Actas de Reuniones": 0,
+          "15-Autorizaciones de Pago": 0,
+          "16-Certificados Trabajador con Discapacidad": 0,
+          "18-Informes de Supervision": 0,
+          "19-Reuniones de Avance": 0,
+          "2-Documentos Proceso de Licitacion ANH 05 LP 2023": 0,
+          "20-Licencias de Software": 0,
+          "21-Personal Minimo": 0,
+          "22-Plan Detallado de Trabajo y Cronogramas": 0,
+          "23-Acta de Terminacion": 0,
+          "3-Pliego de Condiciones": 0,
+          "4-Matriz de Riesgos": 0,
+          "5-Cdp": 0,
+          "6-Rp": 0,
+          "7-Polizas": 0,
+          "8-Viabilidad Juridica": 0,
+          "9-Resolucion": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_225_2015_CT_ANH_GEOPROCESADOS",
+      "contract_name": "ORGANIZADO_225_2015_CT_ANH_GEOPROCESADOS",
+      "contract_id": "225_2015",
+      "contract_type": "CT",
+      "operator": "GEOPROCESADOS",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 421,
+        "metadata_json": 421,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 1207
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Pliego Condiciones": 0,
+          "10-Acta Liquidación": 0,
+          "2-Propuesta": 0,
+          "3-Contrato": 0,
+          "4-Designacion de Supervisor": 0,
+          "5-Acta de Inicio": 0,
+          "6-Informes de Supervision": 0,
+          "7-Actas de Estado": 0,
+          "8-Balances": 0,
+          "9-Acta de Terminacion": 0
+        }
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/023_2009_CV_INVEMAR",
+      "contract_name": "023_2009_CV_INVEMAR",
+      "contract_id": "023_2009",
+      "contract_type": "",
+      "operator": "",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 3,
+        "metadata_json": 3,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      },
+      "adm_structure": {
+        "has_adm": false,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {}
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/BLOQUE_MORICHE",
+      "contract_name": "BLOQUE_MORICHE",
+      "contract_id": "BLOQUE_MORICHE",
+      "contract_type": "",
+      "operator": "",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 5,
+        "metadata_json": 5,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      },
+      "adm_structure": {
+        "has_adm": false,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {}
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/BLOQUE_PUT_6",
+      "contract_name": "BLOQUE_PUT_6",
+      "contract_id": "BLOQUE_PUT_6",
+      "contract_type": "",
+      "operator": "",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 18,
+        "metadata_json": 18,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      },
+      "adm_structure": {
+        "has_adm": false,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {}
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/SOL-3227",
+      "contract_name": "SOL-3227",
+      "contract_id": "SOL_3227",
+      "contract_type": "",
+      "operator": "",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 56,
+        "metadata_json": 56,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 66
+      },
+      "adm_structure": {
+        "has_adm": false,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {}
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_035_2008_CT_ANH_CARSON",
+      "contract_name": "ORGANIZADO_035_2008_CT_ANH_CARSON",
+      "contract_id": "035_2008",
+      "contract_type": "CT",
+      "operator": "CARSON",
+      "exists": true,
+      "domain": "onshore_geophysics",
+      "domain_reason": "keyword:CARSON",
+      "tier": 1,
+      "counts": {
+        "content_md": 7324,
+        "metadata_json": 7324,
+        "gis_files": 0,
+        "well_log_md": 611,
+        "plain_md": 1992
+      },
+      "adm_structure": {
+        "has_adm": true,
+        "pre_contractual_count": 0,
+        "suscripcion_ejecucion_count": 0,
+        "ejecucion_count": 0,
+        "cierre_count": 0,
+        "adm_pdfs_total": 0,
+        "detected_classes": [],
+        "phase_breakdown": {
+          "1-Estudio de Conveniencia y Oportunidad": 0,
+          "2-Eset": 0,
+          "3-Viabilidad Juridica": 0,
+          "4-Contrato": 0,
+          "5-Balance": 0,
+          "6-Paz y Salvo": 0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "contracts_total": 26,
+    "contracts_existing": 25,
+    "domain_distribution": {
+      "geological_mapping": 5,
+      "generic": 16,
+      "onshore_geophysics": 2,
+      "well_drilling": 1,
+      "seismic_acquisition": 2
+    },
+    "tier_distribution": {
+      "1": 25,
+      "2": 1
+    },
+    "totals": {
+      "content_md": 230027,
+      "metadata_json": 7211315,
+      "gis_files": 0,
+      "well_log_md": 1010,
+      "plain_md": 12940
+    },
+    "adm_totals": {
+      "contracts_with_adm": 17,
+      "total_adm_pdfs": 0,
+      "detected_ontology_classes": {}
+    }
+  }
+}

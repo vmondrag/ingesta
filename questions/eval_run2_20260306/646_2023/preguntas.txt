@@ -1,0 +1,18 @@
+# Preguntas Evaluacion RAG - Contrato 646/2023 (ANH-UTINFORSEIS)
+# Dominio: Procesamiento e Integracion de Informacion Sismica
+# 15 preguntas calibradas (no dependen de contenido visual exclusivo)
+¿Cual fue el objeto del contrato 646 de 2023 entre la ANH y la UT INFORSEIS, y que tipo de informacion sismica se proceso?
+¿Que programas sismicos o lineas sismicas fueron objeto de procesamiento o reprocesamiento en el contrato 646-2023?
+¿Cuales son las cuencas sedimentarias cubiertas por la informacion sismica del contrato 646-2023?
+¿Que parametros de procesamiento sismico se aplicaron: tipo de migracion, velocidades, datum y metodos de apilamiento?
+¿Que formatos de entrega se establecieron para los productos sismicos procesados (SEG-Y, PDF, TIF)?
+¿Cuantos kilometros de lineas sismicas 2D fueron reprocesados y en que areas geograficas se concentraron?
+¿Que mejoras en la calidad de imagen sismica se lograron con el reprocesamiento respecto a los datos originales?
+¿Que informacion sobre la estructura geologica del subsuelo revelan las secciones sismicas procesadas?
+¿Cuales fueron los principales horizontes sismicos interpretados y a que formaciones geologicas corresponden?
+¿Que tipo de control de calidad (QC) se aplico a los datos sismicos reprocesados?
+¿Que informacion sobre fallas geologicas y estructuras se identifico en las secciones sismicas?
+¿Cuales son los productos finales entregados al Banco de Informacion Petrolera (EPIS) de la ANH?
+¿Que software y herramientas de procesamiento sismico se utilizaron en el proyecto?
+¿Que recomendaciones tecnicas se incluyen en los informes del contrato sobre la calidad de los datos sismicos?
+¿Cuales son las conclusiones del contrato 646-2023 sobre el potencial exploratorio de las areas evaluadas?

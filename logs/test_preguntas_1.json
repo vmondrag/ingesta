@@ -1,0 +1,14 @@
+[
+  {
+    "index": 1,
+    "question": "Cual es el sistema de referencia espacial (CRS) reportado para Bloques.shp en Figura1?",
+    "answer": "No se puede determinar el sistema de referencia espacial (CRS) reportado para Bloques.shp en Figura1 con la información proporcionada.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.93,
+    "error": ""
+  }
+]

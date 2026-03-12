@@ -1,0 +1,52 @@
+{
+  "contract_high_keywords": [
+    "minuta", "contrato_principal", "convenio", "acuerdo",
+    "objeto_contractual", "clausula", "obligacion"
+  ],
+  "contract_legal_keywords": [
+    "otrosi", "adicion", "cesion", "prorroga", "suspension",
+    "terminacion", "liquidacion", "resolucion", "adjudicacion"
+  ],
+  "contract_support_keywords": [
+    "acta_inicio", "acta_cierre", "informe_cumplimiento",
+    "informe_ejecucion", "balance", "seguimiento"
+  ],
+  "contract_low_keywords": [
+    "factura", "recibo", "formato_vacio", "caratula",
+    "indice", "tabla_contenido", "memorando_interno"
+  ],
+  "adm_subdirectory_map": {
+    "1-estudio de conveniencia": {"phase": "pre_contractual", "bonus": 3},
+    "2-eset":                    {"phase": "pre_contractual", "bonus": 3},
+    "3-viabilidad juridica":     {"phase": "pre_contractual", "bonus": 3},
+    "4-contrato":                {"phase": "suscripcion_ejecucion", "bonus": 5},
+    "5-balance":                 {"phase": "ejecucion", "bonus": 3},
+    "6-paz y salvo":             {"phase": "cierre", "bonus": 4}
+  },
+  "filename_to_ontology_class": {
+    "minuta|contrato_principal":           "Contract",
+    "resolucion|acto_administrativo":      "Resolution",
+    "poliza|garantia":                     "PolicyDocument",
+    "acta.*inicio":                        "MinutesDocument",
+    "otrosi|adicion|modificacion":         "Addendum",
+    "cesion|transferencia":                "AssignmentAct",
+    "prorroga|extension":                  "ExtensionAct",
+    "suspension":                          "SuspensionAct",
+    "terminacion|liquidacion|acta.*final": "TerminationAct",
+    "paz.*salvo":                          "ContractDocument",
+    "certificado.*cumplimiento":           "ContractDocument",
+    "terminos.*referencia|tdr|pliego":     "AnnexDocument",
+    "estudio.*conveniencia|estudio.*previo": "ContractDocument",
+    "viabilidad|concepto.*juridico":       "LegalInstrument",
+    "evaluacion.*tecnica|eset":            "ContractDocument",
+    "informe.*cumplimiento|balance":       "ContractDocument",
+    "acta(?!.*inicio|.*liquidacion)":      "MinutesDocument",
+    "convenio|acuerdo":                    "Agreement"
+  },
+  "contract_type_prefixes": {
+    "CT":  "EPContract",
+    "CTI": "TechnicalEvaluationContract",
+    "CVD": "DelegationAgreement",
+    "CVM": "FrameworkAgreement"
+  }
+}

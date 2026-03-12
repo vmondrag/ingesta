@@ -1,0 +1,429 @@
+{
+  "generated_at": "2026-02-17T00:27:12+00:00",
+  "list_file": "/home/user/ingesta/LISTA_INGESTA_DIRECTORIOS.md",
+  "duplicates_skipped": 1,
+  "contracts": [
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_535_2018_CT_ANH_SANDER",
+      "contract_name": "ORGANIZADO_535_2018_CT_ANH_SANDER",
+      "contract_id": "535_2018",
+      "exists": true,
+      "domain": "seismic_acquisition",
+      "domain_reason": "keyword:SANDER",
+      "tier": 1,
+      "counts": {
+        "content_md": 53,
+        "metadata_json": 53,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 6
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_440_2020_CTI_ANH_UPTC",
+      "contract_name": "ORGANIZADO_440_2020_CTI_ANH_UPTC",
+      "contract_id": "440_2020",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UPTC",
+      "tier": 1,
+      "counts": {
+        "content_md": 2844,
+        "metadata_json": 2844,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 83
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_463_2021_CT_ANH_UPTC",
+      "contract_name": "ORGANIZADO_463_2021_CT_ANH_UPTC",
+      "contract_id": "463_2021",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UPTC",
+      "tier": 1,
+      "counts": {
+        "content_md": 787,
+        "metadata_json": 787,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_481_2020_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "contract_name": "ORGANIZADO_481_2020_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "contract_id": "481_2020",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:SGC",
+      "tier": 1,
+      "counts": {
+        "content_md": 189,
+        "metadata_json": 189,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 14
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_035_2008_CT_ANH_CARSON",
+      "contract_name": "ORGANIZADO_035_2008_CT_ANH_CARSON",
+      "contract_id": "035_2008",
+      "exists": true,
+      "domain": "onshore_geophysics",
+      "domain_reason": "keyword:CARSON",
+      "tier": 1,
+      "counts": {
+        "content_md": 7324,
+        "metadata_json": 7324,
+        "gis_files": 0,
+        "well_log_md": 611,
+        "plain_md": 1992
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_name": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_id": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:ASSET_DB",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "contract_name": "ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "contract_id": "314_2015",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:UTINTERV",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "contract_name": "ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "contract_id": "074_2005",
+      "exists": true,
+      "domain": "onshore_geophysics",
+      "domain_reason": "keyword:CARSON",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 23
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_169_2012_CT_ANH_COGS",
+      "contract_name": "ORGANIZADO_169_2012_CT_ANH_COGS",
+      "contract_id": "169_2012",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:COGS",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 12,
+        "plain_md": 2
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/GIS",
+      "contract_name": "GIS",
+      "contract_id": "GIS",
+      "exists": false,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/CBM",
+      "contract_name": "CBM",
+      "contract_id": "CBM",
+      "exists": true,
+      "domain": "well_drilling",
+      "domain_reason": "keyword:CBM",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 6
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_315_2012_CT_ANH_SUNGEMINI",
+      "contract_name": "ORGANIZADO_315_2012_CT_ANH_SUNGEMINI",
+      "contract_id": "315_2012",
+      "exists": false,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "contract_name": "ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "contract_id": "2062057_2006",
+      "exists": false,
+      "domain": "generic",
+      "domain_reason": "keyword:FONADE",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "contract_name": "ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "contract_id": "014_2010",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:EAFIT",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 38,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "contract_name": "ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "contract_id": "2072122_2007",
+      "exists": true,
+      "domain": "seismic_acquisition",
+      "domain_reason": "keyword:G2SEISMIC",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 407
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "contract_name": "ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "contract_id": "431_2020",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UCALDAS",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 84
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "contract_name": "ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "contract_id": "097_2005",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UTKPITALGEO",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 104
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "contract_name": "ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "contract_id": "2101705_2010",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:FONADE",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 262,
+        "plain_md": 24
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_086_2007_CTI_ANH_UNAL",
+      "contract_name": "ORGANIZADO_086_2007_CTI_ANH_UNAL",
+      "contract_id": "086_2007",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UNAL",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 1891,
+        "plain_md": 603
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/MULTICLIENTE_ABANICO_MAGDALENA",
+      "contract_name": "MULTICLIENTE_ABANICO_MAGDALENA",
+      "contract_id": "MULTICLIENTE",
+      "exists": true,
+      "domain": "seismic_acquisition",
+      "domain_reason": "keyword:MULTICLIENTE",
+      "tier": 1,
+      "counts": {
+        "content_md": 51,
+        "metadata_json": 51,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 57
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "contract_name": "ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "contract_id": "058_2013",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:ECOPETROL",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 22
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "contract_name": "ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "contract_id": "203_2012",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UTEXPLORASUR",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 7891
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_060_2005_CT_ANH_BGPCOL",
+      "contract_name": "ORGANIZADO_060_2005_CT_ANH_BGPCOL",
+      "contract_id": "060_2005",
+      "exists": true,
+      "domain": "seismic_acquisition",
+      "domain_reason": "keyword:BGPCOL",
+      "tier": 1,
+      "counts": {
+        "content_md": 8509,
+        "metadata_json": 8509,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 46
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_214_2015_CT_ANH_LITHOSPERA",
+      "contract_name": "ORGANIZADO_214_2015_CT_ANH_LITHOSPERA",
+      "contract_id": "214_2015",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:LITHOSPERA",
+      "tier": 1,
+      "counts": {
+        "content_md": 1220,
+        "metadata_json": 1220,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 95
+      }
+    },
+    {
+      "path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "contract_name": "ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "contract_id": "236_2021",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:SGC",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 177
+      }
+    }
+  ],
+  "summary": {
+    "contracts_total": 25,
+    "contracts_existing": 22,
+    "domain_distribution": {
+      "seismic_acquisition": 4,
+      "geological_mapping": 8,
+      "generic": 10,
+      "onshore_geophysics": 2,
+      "well_drilling": 1
+    },
+    "tier_distribution": {
+      "1": 8,
+      "2": 17
+    },
+    "totals": {
+      "content_md": 20977,
+      "metadata_json": 20977,
+      "gis_files": 0,
+      "well_log_md": 2814,
+      "plain_md": 11636
+    }
+  }
+}

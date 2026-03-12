@@ -1,0 +1,13 @@
+# Preguntas Evaluacion RAG - Contrato 225/2015 (ANH-GEOPROCESADOS)
+# Dominio: Geoprocesamiento y Analisis de Datos Geofisicos
+# 10 preguntas calibradas (150 docs ingestados - set mas reducido)
+¿Cual fue el objeto del contrato 225 de 2015 entre la ANH y Geoprocesados, y que tipo de datos geofisicos se procesaron?
+¿En que cuencas o areas geograficas se concentro el trabajo de geoprocesamiento del contrato 225-2015?
+¿Que metodologias de procesamiento de datos geofisicos se aplicaron en el contrato?
+¿Cuales fueron los principales productos cartograficos o mapas generados como resultado del contrato?
+¿Que tipo de datos de entrada (gravimetria, magnetometria, sismica) se utilizaron para el geoprocesamiento?
+¿Que software o herramientas especializadas se emplearon en el procesamiento de datos geofisicos?
+¿Cuales son los formatos de entrega de los productos finales del contrato 225-2015?
+¿Que informacion sobre la estructura del basamento o la configuracion geologica se obtuvo del procesamiento?
+¿Cuales fueron los principales desafios tecnicos encontrados durante el geoprocesamiento?
+¿Cuales son las conclusiones y recomendaciones del contrato 225-2015 para futuras actividades de exploracion?

@@ -1,0 +1,23 @@
+[
+  {
+    "index": 1,
+    "question": "¿Cuál fue el objeto del contrato ANH 035 de 2008, qué métodos geofísicos se ejecutaron y cuál fue el valor contractual? Responde con citas.",
+    "capability": "OBL-IA-01/02",
+    "criterion": "Incluye objeto, metodos geofisicos y valor contractual con al menos 1 cita.",
+    "answer": "**Objeto del Contrato ANH 035 de 2008:**\n\n* \"La prestación de servicios técnicos de Adquisición, Procesamiento e Interpretación de datos Aerogravimétricos y Aeromagnetométricos en la cuenca de la Cordillera Oriental sector de Soapaga y el piedemonte de la Cordillera Oriental - Llanos Orientales, de un total de Nueve mil quinientos setenta kilómetros (9.570 km) con una malla o grilla de cinco por diez kilómetros (5 x 10 km)\" [1]\n\n**Métodos Geofísicos Ejecutados:**\n\n* **Adquisición de Datos Gravimétricos y Magnéticos** en el área especificada [2]\n* **Procesamiento de los Datos Adquiridos** [2]\n* **Evaluación de la geometría del sector de la Cuenca seleccionado** a partir de la generación de mapas de Anomalías de Bouguer Total y de Anomalías de Intensidad de Campo Total, reducidas al polo [2]\n* **Definición de Profundidad y Tipo de Basamento** soportada en transformaciones generadas a partir de mapas y información sismica y de pozos suministrada por la ANH [2]\n* **Elaboración de Mapas Estructurales** al tope del basamento y en las unidades cronoestratigráficas visibles diferenciables [2]\n* **Definición del Modelo Estructural del Sector seleccionado de la Cuenca** con base en toda la información precedente [2]\n* **Interpretación Gravimétrica Cuantitativa** incluyendo:\n\t+ Elaboración de Mapas de Anomalía de Bouguer Total (regional y residual) con controles geológicos y geofísicos [3]\n\t+ Generación de Mapas Regionales y Residuales con Control Geológico-Geofísico [3]\n\n**Valor Contractual:**\n\n* \"La cuantía del presente Contrato se estima en la suma de TREs MIL DOSCIENTOS CINCUENTA YOCHO MILL\" [4] (Nota: El texto proporcionado parece estar incompleto, por lo que el valor exacto no se puede determinar completamente a partir de la información disponible).\n\n**Referencias (Citas):**\n\n[1] CONTRATO 35 DE 2008.pdf.content (CLAUSULA PRIMERA.-OBJETO Y ALCANCE DE LAS ACTIVIDADES, 1.OBJETO)\n\n[2] CONTRATO 35 DE 2008.pdf.content (CLAUSULA PRIMERA.-OBJETO Y ALCANCE DE LAS ACTIVIDADES, 1.1 ALCANCE DE LAS ACTIVIDADES)\n\n[3] CONTRATO 35 DE 2008.pdf.content (1.2.4.1.1.2 Interpretación Gravimétrica Cuantitativa)\n\n[4] CONTRATO 35 DE 2008.pdf.content (CLAUSULA SEXTA.-VALOR Y FORMA DE PAGO, 6.1 VALOR)",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 11.081,
+    "exactitud_auto": 21.46,
+    "citas_auto": 0.0,
+    "cobertura_auto": 33.33,
+    "riesgo_alucinacion_auto": 76.0,
+    "completitud_auto": 73.33,
+    "score_total_auto": 27.7,
+    "pass": false,
+    "error": ""
+  }
+]

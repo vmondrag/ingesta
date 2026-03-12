@@ -1,0 +1,122 @@
+[
+  {
+    "index": 1,
+    "question": "Cual es el sistema de referencia espacial (CRS) reportado para Bloques.shp en Figura1?",
+    "answer": "No se puede determinar el sistema de referencia espacial (CRS) reportado para Bloques.shp en Figura1 con la información proporcionada.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.062,
+    "error": ""
+  },
+  {
+    "index": 2,
+    "question": "Cuantas entidades (featureCount) tiene Bloques.shp y cual es su tipo geometrico?",
+    "answer": "El archivo Bloques.shp tiene un tamaño de 0.00 MB y contiene la información de los bloques geoespaciales. Sin embargo, en la información proporcionada no se especifica el número exacto de entidades (featureCount) ni su tipo geométrico.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.646,
+    "error": ""
+  },
+  {
+    "index": 3,
+    "question": "Cuales son los campos de atributos principales listados para Bloques.shp?",
+    "answer": "No hay información disponible sobre los campos de atributos principales para Bloques.shp en el contexto proporcionado.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.287,
+    "error": ""
+  },
+  {
+    "index": 4,
+    "question": "Cual es el extent reportado para Bloques.shp (xmin, ymin, xmax, ymax)?",
+    "answer": "No se proporciona el extent (xmin, ymin, xmax, ymax) en el metadato para Bloques.shp.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.211,
+    "error": ""
+  },
+  {
+    "index": 5,
+    "question": "Cual es la compania, el pozo, el campo y el UWI/API para CANO NEGRO 1?",
+    "answer": "Compañía: OXY  \nPozo: CANO NEGRO 1  \nCampo: WILDCAT  \nUWI: CNEG0001",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.237,
+    "error": ""
+  },
+  {
+    "index": 6,
+    "question": "Cual es el rango de profundidad MD (inicio y fin) y el paso de muestreo de CANO NEGRO 1?",
+    "answer": "No hay información disponible sobre CANO NEGRO 1 en el contexto proporcionado.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.108,
+    "error": ""
+  },
+  {
+    "index": 7,
+    "question": "Cual es el valor nulo y cuantas curvas se reportan para CANO NEGRO 1?",
+    "answer": "El valor nulo es -999.25. No hay información sobre el número de curvas para CANO NEGRO 1 en el contexto proporcionado.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.204,
+    "error": ""
+  },
+  {
+    "index": 8,
+    "question": "Enumera al menos 10 curvas del pozo CANO NEGRO 1 con sus unidades.",
+    "answer": "Lo siento, no hay información disponible sobre el pozo \"CANO NEGRO 1\" en el contexto proporcionado.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.155,
+    "error": ""
+  },
+  {
+    "index": 9,
+    "question": "Que nombres de pozos aparecen en la carpeta LAS Files de INF_VALLE_LUNAR segun la metadata ingestada?",
+    "answer": "CANO NEGRO 1, ST RO-12, PICA PICO-1, EL MIEDO 3, ST RO-10, EL MIEDO 5, EL MIEDO-4, EL MIEDO 1, EL MIEDO 2",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.808,
+    "error": ""
+  },
+  {
+    "index": 10,
+    "question": "Segun la metadata de LAS de Valle Lunar, en que pais y provincia/estado estan ubicados los pozos?",
+    "answer": "Los pozos están ubicados en el país Colombia, y las provincias/estados son VICHADA y CASANARE.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 1.387,
+    "error": ""
+  }
+]

@@ -1,0 +1,23 @@
+# Preguntas Expertas v3 - Contrato 440/2020 (ANH-UPTC) - CBM Prefactibilidad
+# 20 preguntas (4+ sobre imágenes/mapas/figuras)
+# Dominio: Coal Bed Methane, Geología del Carbón, Hidrogeología
+¿Cuál es el objeto del contrato 440-2020 entre la ANH y la UPTC, qué recurso no convencional se investiga y cuál es la duración del proyecto?
+¿Cuántos bloques y cuencas carboníferas fueron evaluados en la fase diagnóstica del proyecto CBM, y cuál fue el área seleccionada como objetivo?
+¿Cuáles son las características estratigráficas de la Formación Guaduas en el Sinclinal Checua-Lenguazaque: edad, espesor promedio, número de mantos de carbón y espesor neto acumulado?
+¿Qué rango de contenido de gas (scf/ton) se midió en los pozos exploratorios del Sinclinal Checua-Lenguazaque y a qué profundidades?
+¿Cuáles son los valores de reflectancia de vitrinita (Ro) medidos en los carbones del área de estudio y qué rango de madurez térmica representan?
+¿Qué análisis de laboratorio se realizaron sobre las muestras de carbón: proximales, últimos, petrográficos, isotermas de adsorción y cromatografía de gases?
+¿Cuántos pozos exploratorios previos fueron analizados en el área de Checua-Lenguazaque, qué instituciones los perforaron y a qué profundidades?
+Describa el modelo hidrogeológico conceptual del Sinclinal Checua-Lenguazaque: sistemas de recarga-descarga, hidrofacies dominante y tasa de recarga estimada.
+¿Qué parámetros hidráulicos se determinaron mediante la prueba de bombeo y el inventario de puntos de agua, y cuántos puntos se inventariaron?
+¿Cuál es el potencial estimado de Gas in Place (GIP) en TCF para las cuencas evaluadas: Cesar-Ranchería, Cordillera Oriental y Valle Medio del Magdalena?
+¿Qué mapas y figuras se generaron del levantamiento geológico a escala 1:10,000 en el área de 800 km² del Sinclinal Checua-Lenguazaque?
+¿Qué muestran las isotermas de adsorción de Langmuir medidas a diferentes presiones (50-2000 psia) respecto a la capacidad de almacenamiento de gas en los carbones?
+¿Qué información proporcionan los registros de Gamma Ray Espectral medidos en 2,000 metros de afloramiento sobre la secuencia carbonífera?
+Describa los perfiles o secciones geológicas transversales del sinclinal que muestran la geometría estructural, los mantos de carbón y la distribución de facies.
+¿Qué criterios técnicos y no técnicos se utilizaron en la matriz de decisión para seleccionar el área objetivo entre los 25 bloques evaluados?
+¿Cuáles son las características del sistema de clivaje (cleats) en los carbones y cómo afectan la permeabilidad del reservorio CBM?
+¿Qué análisis isotópicos (13C, 2H, 18O, 86Sr) se realizaron en gases y aguas subterráneas, y qué indican sobre el origen del gas?
+¿Qué alternativas de perforación se evaluaron para la Fase II: slim-holes, pozos convencionales, y cuáles son las profundidades y objetivos propuestos?
+¿Cuáles son los municipios del área de estudio y qué restricciones socio-ambientales (títulos mineros, áreas protegidas, comunidades) se identificaron?
+¿Cuáles son las conclusiones principales del estudio respecto a la viabilidad de un proyecto piloto CBM en Colombia y las recomendaciones para la Fase II?

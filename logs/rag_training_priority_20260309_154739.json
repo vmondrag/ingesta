@@ -1,0 +1,3158 @@
+{
+  "generated_at": "2026-03-09T15:50:08+00:00",
+  "list_file": "/home/user/ingesta/LISTA_INGESTA_RUN3.md",
+  "config": {
+    "top_n": 20,
+    "min_value_score": 4,
+    "vision_threshold": 5,
+    "repo_base": "/mnt/RepositorioGG/Contratos VT/"
+  },
+  "summary": {
+    "total_contracts": 15,
+    "total_pdfs_scanned": 27192,
+    "critical_pdfs": 20401,
+    "high_pdfs": 4540,
+    "vision_candidates": 1274
+  },
+  "contracts": [
+    {
+      "contract_id": "058_2013",
+      "contract_name": "ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "domain": "generic",
+      "total_pdfs": 18044,
+      "critical": 17526,
+      "high": 450,
+      "medium": 23,
+      "vision_required": 587,
+      "top_docs": [
+        {
+          "filename": "E0974058_ANEXO_ORITO-64_ORITO-11_OTROS_ESTUDIO REGIONAL_CORRELACION ESTRATIGRAFICA.PDF",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0971828_ANEXO_ORITO-43_ORITO-5_OTROS_ESTUDIO REGIONAL_CORRELACION ESTRATIGRAFICA.PDF",
+          "info_value": 11,
+          "vision_score": 5,
+          "combined": 16,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0455501_ANEXO_COCORNA-39_COCORNA-43_OTROS_CORRELACION ESTRATIGRAFICA.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0452829_ANEXO_TATAMACAL-1_COLUMNA ESTRATIGRAFICA GENERAL _1995.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0467513_ANEXO_PIGOANZA-1_PERFIL ESTRUCTURAL_ANEXO 2.5_1999.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0452822_ANEXO_HATO NUEVO-1_COLUMNA ESTRATIGRAFICA GENERAL _1995.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0467521_ANEXO_HATO NUEVO-3_PERFIL ESTRUCTURAL.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0467522_ANEXO_HATO NUEVO-4_PERFIL ESTRUCTURAL.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0453691_ANEXO_CAMPO ORTEGA NW-SE_SECCION ESTRATIGRAFICA ORTEGA NW-SE_ENCLOSURE 24_1996.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454390_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRATIGRAFICA 1-1_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454391_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRUCTURAL 1-1_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454392_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRATIGRAFICA 2-2_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454393_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRUCTURAL 2-2_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454394_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRATIGRAFICA 3-3_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454396_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRATIGRAFICA 4-4_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454397_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRATIGRAFICA 5-5_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454398_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRUCTURAL 6-6_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454399_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRATIGRAFICA 7-7_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454400_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRUCTURAL 7-7_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "E0454401_ANEXO_CAMPO PALAGUA_BLOQUE 145_SECCION ESTRATIGRAFICA 8-8_1993.PDF",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "203_2012",
+      "contract_name": "ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "domain": "geological_mapping",
+      "total_pdfs": 5633,
+      "critical": 1351,
+      "high": 2852,
+      "medium": 71,
+      "vision_required": 284,
+      "top_docs": [
+        {
+          "filename": "Informe Final_Gravimetria_Magnetometria_08_10_2013.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_DE_OPERACIONES_MM_2D_2012_UT_EXPLORASUR.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 15 MAPA DE VELOCIDADES  SECUENCIA 2.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 16 MAPA DE VELOCIDADES  SECUENCIA 3.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 17 MAPA DE VELOCIDADES  SECUENCIA 4.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 18 MAPA DE VELOCIDADES  SECUENCIA 5.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 19 MAPA DE VELOCIDADES  SECUENCIA 6.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 20 MAPA DE VELOCIDADES  SECUENCIA 7.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 22 MAPA ESTRUCTURAL EN PROFUNDIDAD SECUENCIA 3.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 23 MAPA ESTRUCTURAL EN PROFUNDIDAD SECUENCIA 4.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 24 MAPA ESTRUCTURAL EN PROFUNDIDAD SECUENCIA 5.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 25 MAPA ESTRUCTURAL EN PROFUNDIDAD SECUENCIA 6.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 26 MAPA ESTRUCTURAL EN PROFUNDIDAD SECUENCIA 7.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO 9 MAPA ESTRUCTURAL EN TIEMPO SECUENCIA 2.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO10 MAPA ESTRUCTURAL EN TIEMPO SECUENCIA 3.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO11 MAPA ESTRUCTURAL EN TIEMPO SECUENCIA 4.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO12 MAPA ESTRUCTURAL EN TIEMPO SECUENCIA 5.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO13 MAPA ESTRUCTURAL EN TIEMPO SECUENCIA 6.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO14 MAPA ESTRUCTURAL EN TIEMPO SECUENCIA 7.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO21 MAPA ESTRUCTURAL EN PROFUNDIDAD SECUENCIA 2.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "2072122_2007",
+      "contract_name": "ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "domain": "seismic_acquisition",
+      "total_pdfs": 928,
+      "critical": 511,
+      "high": 375,
+      "medium": 6,
+      "vision_required": 234,
+      "top_docs": [
+        {
+          "filename": "INFORME_FINAL_OPERACIONES_BUENAVENTURA.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe Interpretación Sísmica Chocó 2D 2006.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_PROCESO_CHOCO-BUENAVENTURA-2D-2006_PRIMERA_FASE.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "CHOCO-BUENAVENTURA_2D-2006_INFORME_FINAL_DE_GEOLOGIA_LINEAS_SISIMICAS.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_OPERACIONES_BUENAVENTURA.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "CHOCO-BUENAVENTURA_2D-2006_INFORME_FINAL_DE_GEOLOGIA_LINEAS_SISIMICAS.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "BasamentoPSTM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Discordancia Eoc_OligPSTM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Discordancia Mio_PlioPSTM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "TopeMunguidoPSTM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "TopeSierraPSTM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "BasamentoPSDM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Discordancia Eoc_OligPSDM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Discordancia Mio_PlioPSDM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "TopeMunguidoPSDM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "TopeSierraPSDM.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-CH(B)-2006-14_PSDM_IN.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-CH(B)-2006-14_PSTM_IN.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_INTERPRETACION_CHOCO2006CHOCO.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME FINAL INTERPRETACION CHOCO2006CHOCO  FRQARG-Jul1810- 01 pm.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "2101705_2010",
+      "contract_name": "ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "domain": "generic",
+      "total_pdfs": 623,
+      "critical": 345,
+      "high": 270,
+      "medium": 2,
+      "vision_required": 1,
+      "top_docs": [
+        {
+          "filename": "INFORME_FINAL_PERFORACION_Y_GEOLOGIA.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "FMI_ANH-TUMACO-1-ST-P_1_200.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "interact.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "VSI_Chinese.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "VSI_English.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME FINAL PERFORACIÓN Y GEOLOGÍA.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "FMI_ANH-TUMACO-1-ST-P_1_200.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "interact.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "VSI_Chinese.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "VSI_English.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "RGC_TUMACO1STP.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-TUMACO-1-ST-P_FMI_S200_14APR2011.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-TUMACO-1-ST-P_FMI_S500_14APR2011.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-TUMACO-1-ST-P_FMI_S40_06SEP2011.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH_TUMACO1ST_CBL200_3SEP11.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-TUMACO-1-ST-P_FMI_S200_07JUL2011.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-TUMACO-1-ST-P_FMI_S500_07JUL2011.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Formation Evaluation Report_Tumaco1.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe FMI Tumaco-1ST.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH_Tumaco-1STP_ElanPlus_750_4930_200.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "contract_name": "ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "domain": "generic",
+      "total_pdfs": 517,
+      "critical": 156,
+      "high": 125,
+      "medium": 14,
+      "vision_required": 171,
+      "top_docs": [
+        {
+          "filename": "T3_Loto_Trinidad_depth.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "T4_Canobravo_Guarilaque_depth.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "T1_Trinidad_Topo-TWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "T2_Guarilaque_LaHeliera-TWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "T3_Loto_Trinidad-TWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "T4_Canobravo_Guarilaque-TWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "Correlaciones.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralBasamentoDEPTH.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralBasamentoTWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralCambricoTWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralCarboniferoDEPTH.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralCarboniferoTWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralDevonicoDEPTH.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralDevonicoTWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralDevónicoDEPTH.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralDiscPaleozoicoDEPTH.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "SismicaInterpretada.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralDiscPaleozoicoTWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralOrdovicicoInferiorDEPTH.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "MapaEstructuralOrdovicicoInferiorTWT.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "431_2020",
+      "contract_name": "ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "domain": "geological_mapping",
+      "total_pdfs": 385,
+      "critical": 152,
+      "high": 39,
+      "medium": 5,
+      "vision_required": 13,
+      "top_docs": [
+        {
+          "filename": "P7_Interpretacion_sismica.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "PRODUCTOS 4_6_Evaluacion_reservorio_Roca_sello.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "533351 EVALUACION DE LAS HOJAS DE VIDA.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "537870 ANEXO OFICIO MODIFICACION DE TRES PERFILES.pdf",
+          "info_value": 8,
+          "vision_score": 5,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "537870 OFICIO MODIFICACION DE TRES PERFILES.pdf",
+          "info_value": 8,
+          "vision_score": 5,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "2--Perfiles-equipo-m-nimo_233_20201023110729.pdf",
+          "info_value": 8,
+          "vision_score": 5,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "2. Perfiles equipo mínimo_20201026110146.pdf",
+          "info_value": 8,
+          "vision_score": 5,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "2--Perfiles-equipo-m-nimo_233_20201023110729.pdf",
+          "info_value": 8,
+          "vision_score": 5,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "P10-15_Mod Sist Petrolíferos&Prospectividad SSJ-SJ-URA.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "P18_Informe FINAl cto 431 de 2020.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Producto P3_CARTAS_CRONOESTRATIGRÁFICAS_SE.pdf",
+          "info_value": 8,
+          "vision_score": 5,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Producto P5_MAPAS_PALEOGEOGRÁFICOS.pdf",
+          "info_value": 8,
+          "vision_score": 5,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "P1_Fig_1.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "P1_Fig_5mxd.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "P4-P6_Fig_2.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "P8_Fig_1.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "P8_Fig_5.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "DOCUMENTOS ROBERTO LINARES.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "P2_Fig_1.1.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "P3_Fig_1.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "014_2010",
+      "contract_name": "ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "domain": "generic",
+      "total_pdfs": 337,
+      "critical": 159,
+      "high": 169,
+      "medium": 2,
+      "vision_required": 8,
+      "top_docs": [
+        {
+          "filename": "Anexo_I_Informe_Final_Version_Ingles.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo_H_Informe_Final_Version_Espanol.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo_I_Informe_Final_Version_Ingles.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo_H_Informe_Final_Version_Espanol.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "PRESENTACION AMAGA NOVIEMBRE 2011.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "PRESENTACION BOYACA NOVIEMBRE 2011 .pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo_G2_Mapa_localizacion_Perforaciónes_25.000sur.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo _G1_Mapa_localizacion_Perforaciones_25.000_Norte.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo _G1_Mapa_localizacion_Perforaciones_25.000_Norte.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo_G2_Mapa_localizacion_Perforaciónes_25.000sur.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo_G2_Mapa_localizacion_Perforaciónes_25.000sur.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo _G1_Mapa_localizacion_Perforaciones_25.000_Norte.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO_C_Analisis_de_cuenca.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANEXO_C_Analisis_de_cuenca.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "PRESENTACION AMAGA NOVIEMBRE 2011.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "PRESENTACION BOYACA NOVIEMBRE 2011 .pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo E3-14 Tunja 2.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo E3-15 Ventaquemada 1.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo G2-2 ANALISIS INMEDIATOSCUENCACARBONIFERAAMAGA.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo G1-3-11 INFORME  POZO PAIPA  1.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "314_2015",
+      "contract_name": "ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "domain": "generic",
+      "total_pdfs": 201,
+      "critical": 43,
+      "high": 31,
+      "medium": 2,
+      "vision_required": 0,
+      "top_docs": [
+        {
+          "filename": "ANH-CR-MONTECARLO-1X_INFORME_FINAL_INTERVENTORIA_MUESTREO_SUBSUELO_MEDIANTE_PERFORACION_POZOS_ABR-2016.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH_CR_EL_CERRO-1X_INFORME_FINAL_INTERVENTORIA_MUESTREO_SUBSUELO_MEDIANTE_PERFORACION_POZOS_ABR-2016.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH_VMM_EL_TRIUNFO-1X_INFORME_FINAL_INTERVENTORIA_MUESTREO_SUBSUELO_MEDIANTE_PERFORACION_POZOS_ABR-2016.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH_VMM_LA_PISTA-1X_INFORME_FINAL_INTERVENTORIA_MUESTREO_SUBSUELO_MEDIANTE_PERFORACION_POZOS_ABR-2016.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-CR-LOS_CEREZOS-1X_INFORME_FINAL_INTERVENTORIA_MUESTREO_SUBSUELO_MEDIANTE_PERFORACION_POZOS_ABR-2016.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-VMM-WP271-1X_INFORME_FINAL_INTERVENTORIA_MUESTREO_SUBSUELO_MEDIANTE_PERFORACION_POZOS_ABR-2016.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "Mensual Enero 2016.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "3 Primera Quincena Febrero 2016.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "5 Primera Quincena Abril 2016.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informes finales radicados Control Doc.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Mensual Enero 2016.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "27808_Informe1 Abril_21 Abr 2016.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informes finales radicados Control Doc.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "5 Primera Quincena Abril 2016.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "3 Primera Quincena Febrero 2016.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe Quincenal Abril 15 de 2016.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe final_Apectos HSE.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "2 Primera Quincena Enero 2016.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME FINAL INTERVENTORIA FINAL WP 271 1X.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME FINAL INTERVENTORIA FINAL EL CERRO 1X.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "CBM",
+      "contract_name": "CBM",
+      "domain": "well_drilling",
+      "total_pdfs": 166,
+      "critical": 20,
+      "high": 68,
+      "medium": 2,
+      "vision_required": 20,
+      "top_docs": [
+        {
+          "filename": "Fotos_muestras_CCh1.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Fotos_muestras_CCh2.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Fotos_muestras_CCh1.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Fotos_muestras_CCh2.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "1996-03-31_PATILLA-1. INFORME QUINCENAL DE PERFORACION_1211473699.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "2004-04-30_RIO RANCHERIA. INFORME DE AUDITORIA AMBIENTAL POZOS PATILLA-1 2 3 4 5 6 7 Y 8_2110503539.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "1997-12-31_PATILLA-2. INTENCION DE PERFORAR; ANEXO-1 POSTER_1275414857.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "1997-12-31_PATILLA-2. INTENCION DE PERFORAR; ANEXO-2 LINEA SISMICA INTERPRETADA CR-1979-01A_521536502.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "1997-12-31_PATILLA-3. INTENCION DE PERFORAR; ANEXO-1 POSTER_574350279.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "1997-12-31_PATILLA-3. INTENCION DE PERFORAR; ANEXO-2 LINEA SISMICA INTERPRETADA CR-1979-01A_1222601080.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe_CCh1.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe_CCh2.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Loggeo_CCh1.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Loggeo_CCh2.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Lugeon_CCh1.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe_CCh1.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe_CCh2.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Loggeo_CCh1.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Loggeo_CCh2.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Lugeon_CCh1.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "169_2012",
+      "contract_name": "ORGANIZADO_169_2012_CT_ANH_COGS",
+      "domain": "geological_mapping",
+      "total_pdfs": 116,
+      "critical": 24,
+      "high": 81,
+      "medium": 2,
+      "vision_required": 0,
+      "top_docs": [
+        {
+          "filename": "ANH-SSJ-015-STR-S_INFORME_FINAL_MAYO_2013.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-SSJ-015-STR-S_INFORME_INTENCION_DE_PERFORAR.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-SSJ-17-STR-S_INFORME_FINAL_MAYO_2013.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-SSJ-17-STR-S_INFORME_INTENCION_DE_PERFORAR.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-SSJ-18-STR-S_INFORME_FINAL_MAYO_2013.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-SSJ-18-STR-S_INFORME_INTENCION_DE_PERFORAR.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-SSJ-20-STR-S_INFORME_INTENCION_DE_PERFORAR.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-SSJ-20A-STR-S_INFORME_FINAL_MAYO_2013.PDF",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo Social Patio Bonito.PDF",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo Social Pozo San Anterito.PDF",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo Socual Guateque.PDF",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME EJECUTIVO CSSJ.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "REPORTE DIARIO 10 Dic p15.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "REPORTE DIARIO 10 Dic p15 (1).pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME FINAL  POZO ANH- SSJ-15-STR-S.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "REPORTE DIARIO 10 Dic. p17.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "REPORTE DIARIO 10 Dic. p17 (1).pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME FINAL  POZO ANH- SSJ-17-STR-S.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "REPORTE DIARIO 10 Dic p18.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "REPORTE DIARIO 10 Dic p18 (1).pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "097_2005",
+      "contract_name": "ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "domain": "geological_mapping",
+      "total_pdfs": 110,
+      "critical": 66,
+      "high": 16,
+      "medium": 1,
+      "vision_required": 19,
+      "top_docs": [
+        {
+          "filename": "_2cu0k__.__1.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-01_1344999234.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-06_249112453.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-10_451952125.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-08_2046063812.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-04_1547838906.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-10_451952125.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-06_249112453.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-01_1344999234.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-04_1547838906.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-08_2046063812.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2006-01-01_CESAR RANCHERIA 2D-2005. INFORME FINAL DE PROCESAMIENTO E INTERPRETACION_419793369.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2007-01-01_CESAR RANCHERIA 2D-2005. ANEXO INFORME FINAL DE PROCESAMIENTO E INTERPRETACION_281271209.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2006-12-30_CESAR RANCHERIA 2D-2005.INFORME FINAL DE INTERPRETACION ADICIONAL_939524172.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "2006-12-30_CESAR RANCHERIA 2D-2005.INFORME FINAL DE INTERPRETACION ADICIONAL_939524172.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe Final de Operaciones.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "2005-01-01_CESAR RANCHERIA - 097. SECCION SISMICA INTERPRETADA ANHCR-2005-02_1112513812.pdf",
+          "info_value": 8,
+          "vision_score": 5,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "LAS_NIEVES_2D-2000_LA_LOMA-CESAR-2002.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "2006-01-31_CESAR RANCHERIA 2D-2005. ANEXO INFORME FINAL DE TOPOGRAFIA_1692839806.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "2006-02-17_CESAR RANCHERIA 2D-2005. INFORMES SEMANALES DE OPERACIONES_1120857947.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "315_2012",
+      "contract_name": "ORGANIZADO_315_2012_CT_ANH_SUNGEMINI",
+      "domain": "generic",
+      "total_pdfs": 70,
+      "critical": 5,
+      "high": 54,
+      "medium": 1,
+      "vision_required": 0,
+      "top_docs": [
+        {
+          "filename": "Informe actividades marzo de 2015 - 315.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe actividades enero de 2015 - 315.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe actividades febrero de 2015 - 315.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe supervisión enero a abril 2015 - 315.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe supervisión abril - octubre 2015 - 315.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "MANUAL_DE_ENTREGA_INFORMACION_TECNICA_DE_EP.pdf",
+          "info_value": 7,
+          "vision_score": 3,
+          "combined": 10,
+          "tier": "high"
+        },
+        {
+          "filename": "MANUAL_DE_ENTREGA_INFORMACION_TECNICA_DE_EP.pdf",
+          "info_value": 7,
+          "vision_score": 3,
+          "combined": 10,
+          "tier": "high"
+        },
+        {
+          "filename": "Manual_Usuario_SBIP.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "Manual_Usuario_SBIP_old.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "Manual_Usuario_SBIP_old_2.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "adicion_lista_precios_resol_151.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "Instructivo_de_solicitud_de_datos_EPIS.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "Instructivo_uso_del_portal_EPIS.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "lista_precios_resol_045.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "lista_precios_resol_259.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "lista_precios_resol_341.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "lista_precios_resol_408.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "lista_precios_resol_655.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "manual_suministro_informacion_tecnica.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        },
+        {
+          "filename": "procedimiento_autoatencion.pdf",
+          "info_value": 5,
+          "vision_score": 3,
+          "combined": 8,
+          "tier": "high"
+        }
+      ]
+    },
+    {
+      "contract_id": "2062057_2006",
+      "contract_name": "ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "domain": "generic",
+      "total_pdfs": 37,
+      "critical": 27,
+      "high": 6,
+      "medium": 2,
+      "vision_required": 0,
+      "top_docs": [
+        {
+          "filename": "2008-08-01_2062057. ANALISIS PETROFISICOS Y PETROGRAFICOS INFORME FINAL [2007]_1243580038.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2008-08-01_2062057. ANALISIS PETROFISICOS Y PETROGRAFICOS INFORME FINAL [2007]_1243580038.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "2008-08-01_2062057.ANALISIS PETROFISICOS Y PETROGRAFICOS INFORME FINAL [2007]_1243580038.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe Final Área  Soápaga.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe Final Cuenca Atrato-San Juan.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe Final Cuenca Ranchería-Cesar.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Inf. Final petrografia Soapaga.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe Final Cuenca Sinú-San Jacinto.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "Petrografía y petrofísica Soapaga 2007.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Petrografía y petrofísica Atrato-San Juan 2007.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Petrografía y petrofísica Soapaga 2007.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Petrografía y petrofísica Atrato-San Juan 2007.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Carta presentacion de informe.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Inf. Final Petrofísica Soápaga.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe Final Integrado Soápaga.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Carta presentacion de informe.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe Final Integrado Atrato-San Juan.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Portada Informe Final.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "SINU_SAN JACINTO_ANEXOS 1,2,3.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "Carta presentacion de informe.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "074_2005",
+      "contract_name": "ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "domain": "onshore_geophysics",
+      "total_pdfs": 24,
+      "critical": 16,
+      "high": 4,
+      "medium": 2,
+      "vision_required": 1,
+      "top_docs": [
+        {
+          "filename": "MAPAS INTERPRETACION.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "BasicPrincip-App-GravMagMethods.pdf",
+          "info_value": 12,
+          "vision_score": 3,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME FINAL DE INTERPRETACION.pdf",
+          "info_value": 11,
+          "vision_score": 3,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "VALLE_DEL_RIO_CAUCA_DATA PROCESING REPORT.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Carson Course-Aerogravity.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "AEROGEOFISICA VALLE DEL CAUCA 2006.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "134ANH-Cauca-DR-SP.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-Cauca-DR-Complete Eng.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-CaucaInterp-Complete.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-Cauca-DR-Complete.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "134ANH-Cauca-DR-SP.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-Cauca-DR-Complete Eng.pdf",
+          "info_value": 10,
+          "vision_score": 3,
+          "combined": 13,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe de Procesamiento de Datos.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "Cauca Interpretation Report.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "Cauca Interpretation Report.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "Resumen Geol-operac Pozos Candelaria-1 y Juga-1.pdf",
+          "info_value": 8,
+          "vision_score": 3,
+          "combined": 11,
+          "tier": "critical"
+        },
+        {
+          "filename": "BasicPrincip-App-GravMagMethods.pdf",
+          "info_value": 7,
+          "vision_score": 3,
+          "combined": 10,
+          "tier": "high"
+        },
+        {
+          "filename": "Carson Course-Aerogravity.pdf",
+          "info_value": 7,
+          "vision_score": 3,
+          "combined": 10,
+          "tier": "high"
+        },
+        {
+          "filename": "BasicPrincip-App-GravMagMethods.pdf",
+          "info_value": 7,
+          "vision_score": 3,
+          "combined": 10,
+          "tier": "high"
+        },
+        {
+          "filename": "Carson Course-Aerogravity.pdf",
+          "info_value": 7,
+          "vision_score": 3,
+          "combined": 10,
+          "tier": "high"
+        }
+      ]
+    },
+    {
+      "contract_id": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_name": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "domain": "generic",
+      "total_pdfs": 1,
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "vision_required": 0,
+      "top_docs": [
+        {
+          "filename": "EPIS315-4206.PDF",
+          "info_value": 4,
+          "vision_score": 3,
+          "combined": 7,
+          "tier": "medium"
+        }
+      ]
+    }
+  ],
+  "global_top_documents": [
+    {
+      "contract_id": "058_2013",
+      "domain": "generic",
+      "filename": "E0974058_ANEXO_ORITO-64_ORITO-11_OTROS_ESTUDIO REGIONAL_CORRELACION ESTRATIGRAFICA.PDF",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL/INF/2-Distritos_conv1-10273395/INFORMES_TECNICOS/ANEXOS/ANEXOS_GRAN FORMATO/ND/ND/E0974058_ANEXO_ORITO-64_ORITO-11_OTROS_ESTUDIO REGIONAL_CORRELACION ESTRATIGRAFICA.PDF",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:estudio",
+        "dir:5",
+        "size:11MB",
+        "pdf",
+        "visual:grafica",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "T3_Loto_Trinidad_depth.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/P-5 Anexos de Interpretación/Transectas Regionales/TRANSECTAS DEPTH/T3_Loto_Trinidad_depth.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion,interpretación",
+        "dir:5",
+        "size:13MB",
+        "pdf",
+        "visual:transect",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "T4_Canobravo_Guarilaque_depth.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/P-5 Anexos de Interpretación/Transectas Regionales/TRANSECTAS DEPTH/T4_Canobravo_Guarilaque_depth.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion,interpretación",
+        "dir:5",
+        "size:17MB",
+        "pdf",
+        "visual:transect",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "T1_Trinidad_Topo-TWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/P-5 Anexos de Interpretación/Transectas Regionales/TRANSECTAS TWT/T1_Trinidad_Topo-TWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion,interpretación",
+        "dir:5",
+        "size:106MB",
+        "pdf",
+        "visual:transect",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "T2_Guarilaque_LaHeliera-TWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/P-5 Anexos de Interpretación/Transectas Regionales/TRANSECTAS TWT/T2_Guarilaque_LaHeliera-TWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion,interpretación",
+        "dir:5",
+        "size:52MB",
+        "pdf",
+        "visual:transect",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "T3_Loto_Trinidad-TWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/P-5 Anexos de Interpretación/Transectas Regionales/TRANSECTAS TWT/T3_Loto_Trinidad-TWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion,interpretación",
+        "dir:5",
+        "size:13MB",
+        "pdf",
+        "visual:transect",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "T4_Canobravo_Guarilaque-TWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/P-5 Anexos de Interpretación/Transectas Regionales/TRANSECTAS TWT/T4_Canobravo_Guarilaque-TWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion,interpretación",
+        "dir:5",
+        "size:16MB",
+        "pdf",
+        "visual:transect",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "Correlaciones.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/Correlaciones.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:17MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralBasamentoDEPTH.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralBasamentoDEPTH.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralBasamentoTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralBasamentoTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:16MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralCambricoTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralCambricoTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralCarboniferoDEPTH.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralCarboniferoDEPTH.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:14MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralCarboniferoTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralCarboniferoTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:14MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralDevonicoDEPTH.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralDevonicoDEPTH.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:14MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralDevonicoTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralDevonicoTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:14MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralDevónicoDEPTH.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralDevónicoDEPTH.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:14MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralDiscPaleozoicoDEPTH.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralDiscPaleozoicoDEPTH.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "SismicaInterpretada.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/SismicaInterpretada.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:13MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralDiscPaleozoicoTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralDiscPaleozoicoTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralOrdovicicoInferiorDEPTH.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralOrdovicicoInferiorDEPTH.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralOrdovicicoInferiorTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralOrdovicicoInferiorTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralOrdovicicoMedioDEPTH.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralOrdovicicoMedioDEPTH.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralOrdovicicoMedioTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralOrdovicicoMedioTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralOrdovicicoSuperiorDEPTH.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralOrdovicicoSuperiorDEPTH.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralOrdovicicoSuperiorTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralOrdovicicoSuperiorTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralSiluricoTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralSiluricoTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:14MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralSilúricoDEPTH.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralSilúricoDEPTH.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:14MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "MapaEstructuralSilúricoTWT.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/MapaEstructuralSilúricoTWT.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:14MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "PozosBio.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/PozosBio.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:10MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "PozosInterpretados.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/PozosInterpretados.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:10MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "TopesBasamento.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/TopesBasamento.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:10MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "TopesOrdovicicoInf.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/TopesOrdovicicoInf.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:10MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "TopesPrecambrico.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/TopesPrecambrico.pdf",
+      "metadata_path": "",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "size:10MB",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "058_2013",
+      "domain": "generic",
+      "filename": "E0971828_ANEXO_ORITO-43_ORITO-5_OTROS_ESTUDIO REGIONAL_CORRELACION ESTRATIGRAFICA.PDF",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL/INF/2-Distritos_conv1-10273395/INFORMES_TECNICOS/ANEXOS/ANEXOS_GRAN FORMATO/ECOPETROL S.A/ND/E0971828_ANEXO_ORITO-43_ORITO-5_OTROS_ESTUDIO REGIONAL_CORRELACION ESTRATIGRAFICA.PDF",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:estudio",
+        "dir:5",
+        "pdf",
+        "visual:grafica",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "T1_Trinidad_Topo_depth.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/P-5 Anexos de Interpretación/Transectas Regionales/TRANSECTAS DEPTH/T1_Trinidad_Topo_depth.pdf",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion,interpretación",
+        "dir:5",
+        "pdf",
+        "visual:transect",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "T2_Guarilaque_LaHeliera_depth.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/P-5 Anexos de Interpretación/Transectas Regionales/TRANSECTAS DEPTH/T2_Guarilaque_LaHeliera_depth.pdf",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion,interpretación",
+        "dir:5",
+        "pdf",
+        "visual:transect",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "TopesCambrico.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/TopesCambrico.pdf",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "TopesCarbonifero.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/TopesCarbonifero.pdf",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "TopesDevonico.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/TopesDevonico.pdf",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "TopesOrdovicicoMed.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/TopesOrdovicicoMed.pdf",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "TopesOrdovicicoSup.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/TopesOrdovicicoSup.pdf",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "TopesSilurico.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/TopesSilurico.pdf",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "pdf",
+        "visual:map,mapa",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "236_2021",
+      "domain": "generic",
+      "filename": "Transectas.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC/INF/5-Proyecto de Interpretacion/Proyecto Cartográfico/MAPA/PDF/Transectas.pdf",
+      "metadata_path": "",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "pdf",
+        "visual:map,mapa,transect",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "058_2013",
+      "domain": "generic",
+      "filename": "E0455501_ANEXO_COCORNA-39_COCORNA-43_OTROS_CORRELACION ESTRATIGRAFICA.PDF",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL/INF/3-Distritos_Conv2-10273396/ANEXOS/ANEXOS_GRAN FORMATO/ECOPETROL S.A/COCORNA SUR/E0455501_ANEXO_COCORNA-39_COCORNA-43_OTROS_CORRELACION ESTRATIGRAFICA.PDF",
+      "metadata_path": "",
+      "informational_value": 10,
+      "vision_score": 5,
+      "combined_score": 15,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "med_value:anexo",
+        "dir:5",
+        "size:15MB",
+        "pdf",
+        "visual:grafica",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "058_2013",
+      "domain": "generic",
+      "filename": "E0452829_ANEXO_TATAMACAL-1_COLUMNA ESTRATIGRAFICA GENERAL _1995.PDF",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL/INF/3-Distritos_Conv2-10273396/ANEXOS/ANEXOS_GRAN FORMATO/ECOPETROL S.A/CUISINDE/E0452829_ANEXO_TATAMACAL-1_COLUMNA ESTRATIGRAFICA GENERAL _1995.PDF",
+      "metadata_path": "",
+      "informational_value": 10,
+      "vision_score": 5,
+      "combined_score": 15,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "med_value:anexo",
+        "dir:5",
+        "size:19MB",
+        "pdf",
+        "visual:columna,grafica",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "058_2013",
+      "domain": "generic",
+      "filename": "E0467513_ANEXO_PIGOANZA-1_PERFIL ESTRUCTURAL_ANEXO 2.5_1999.PDF",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL/INF/3-Distritos_Conv2-10273396/ANEXOS/ANEXOS_GRAN FORMATO/ECOPETROL S.A/CUISINDE/E0467513_ANEXO_PIGOANZA-1_PERFIL ESTRUCTURAL_ANEXO 2.5_1999.PDF",
+      "metadata_path": "",
+      "informational_value": 10,
+      "vision_score": 5,
+      "combined_score": 15,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "med_value:anexo",
+        "dir:5",
+        "size:80MB",
+        "pdf",
+        "visual:perfil",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "058_2013",
+      "domain": "generic",
+      "filename": "E0452822_ANEXO_HATO NUEVO-1_COLUMNA ESTRATIGRAFICA GENERAL _1995.PDF",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL/INF/3-Distritos_Conv2-10273396/ANEXOS/ANEXOS_GRAN FORMATO/ECOPETROL S.A/HATO NUEVO/E0452822_ANEXO_HATO NUEVO-1_COLUMNA ESTRATIGRAFICA GENERAL _1995.PDF",
+      "metadata_path": "",
+      "informational_value": 10,
+      "vision_score": 5,
+      "combined_score": 15,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "med_value:anexo",
+        "dir:5",
+        "size:16MB",
+        "pdf",
+        "visual:columna,grafica",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "058_2013",
+      "domain": "generic",
+      "filename": "E0467521_ANEXO_HATO NUEVO-3_PERFIL ESTRUCTURAL.PDF",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL/INF/3-Distritos_Conv2-10273396/ANEXOS/ANEXOS_GRAN FORMATO/ECOPETROL S.A/HATO NUEVO/E0467521_ANEXO_HATO NUEVO-3_PERFIL ESTRUCTURAL.PDF",
+      "metadata_path": "",
+      "informational_value": 10,
+      "vision_score": 5,
+      "combined_score": 15,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "med_value:anexo",
+        "dir:5",
+        "size:32MB",
+        "pdf",
+        "visual:perfil",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "058_2013",
+      "domain": "generic",
+      "filename": "E0467522_ANEXO_HATO NUEVO-4_PERFIL ESTRUCTURAL.PDF",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL/INF/3-Distritos_Conv2-10273396/ANEXOS/ANEXOS_GRAN FORMATO/ECOPETROL S.A/HATO NUEVO/E0467522_ANEXO_HATO NUEVO-4_PERFIL ESTRUCTURAL.PDF",
+      "metadata_path": "",
+      "informational_value": 10,
+      "vision_score": 5,
+      "combined_score": 15,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "med_value:anexo",
+        "dir:5",
+        "size:38MB",
+        "pdf",
+        "visual:perfil",
+        "high_dir_vision"
+      ]
+    },
+    {
+      "contract_id": "058_2013",
+      "domain": "generic",
+      "filename": "E0453691_ANEXO_CAMPO ORTEGA NW-SE_SECCION ESTRATIGRAFICA ORTEGA NW-SE_ENCLOSURE 24_1996.PDF",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL/INF/3-Distritos_Conv2-10273396/ANEXOS/ANEXOS_GRAN FORMATO/ECOPETROL S.A/ORTEGA/E0453691_ANEXO_CAMPO ORTEGA NW-SE_SECCION ESTRATIGRAFICA ORTEGA NW-SE_ENCLOSURE 24_1996.PDF",
+      "metadata_path": "",
+      "informational_value": 10,
+      "vision_score": 5,
+      "combined_score": 15,
+      "priority_tier": "critical",
+      "number_of_pages": 0,
+      "reasons": [
+        "med_value:anexo",
+        "dir:5",
+        "size:67MB",
+        "pdf",
+        "visual:grafica,seccion",
+        "high_dir_vision"
+      ]
+    }
+  ]
+}

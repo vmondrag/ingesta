@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export OUT_BASE="/home/user/ingesta"
+export MAX_VLLM_DOCS="0"
+export SKIP_INGEST="0"
+export OLLAMA_MODEL=""
+export DRY_RUN="0"
+export VLLM_SELECT_PAGES="auto"
+export VLLM_MAX_PAGES_PER_DOC="30"
+export VLLM_DPI="200"
+
+echo '================================================================'
+echo ' VLLM Pipeline (nohup background)'
+echo " Inicio: $(date -Is)"
+echo ' Config:'
+echo "   MAX_VLLM_DOCS=$MAX_VLLM_DOCS"
+echo "   SKIP_INGEST=$SKIP_INGEST"
+echo "   OLLAMA_MODEL=${OLLAMA_MODEL:-<from .env>}"
+echo "   DRY_RUN=$DRY_RUN"
+echo "   VLLM_SELECT_PAGES=$VLLM_SELECT_PAGES"
+echo "   VLLM_MAX_PAGES_PER_DOC=$VLLM_MAX_PAGES_PER_DOC"
+echo '================================================================'
+echo ''
+
+bash /home/user/ingesta/scripts/run_vllm_pipeline.sh
+
+echo ''
+echo '================================================================'
+echo " Fin: $(date -Is)"
+echo '================================================================'

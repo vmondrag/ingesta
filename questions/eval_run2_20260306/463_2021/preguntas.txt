@@ -1,0 +1,18 @@
+# Preguntas Evaluacion RAG - Contrato 463/2021 (ANH-UPTC)
+# Dominio: Cartografia Geologica
+# 15 preguntas calibradas (324 docs del Run 1 + colecciones base)
+¿Cual fue el objeto del contrato 463 de 2021 entre la ANH y la UPTC, y que tipo de cartografia geologica se realizo?
+¿En que area geografica y a que escala se realizo el levantamiento geologico del contrato 463-2021?
+¿Cuales son las principales unidades litoestratigraficas cartografiadas en el area de estudio?
+¿Que metodologia de campo se empleo para el levantamiento geologico: estaciones, muestras, secciones?
+¿Cuales son las principales estructuras geologicas (fallas, pliegues) identificadas en la cartografia?
+¿Que informacion aporta la cartografia geologica sobre la evolucion tectonica del area de estudio?
+¿Que analisis de laboratorio se realizaron sobre las muestras de roca recolectadas en campo?
+¿Cuales son los productos cartograficos finales: mapas geologicos, secciones, columnas estratigraficas?
+¿Que relacion existe entre las unidades cartografiadas y el potencial de recursos del subsuelo?
+¿Que datos de paleontologia o bioestratigrafia se obtuvieron durante el levantamiento?
+¿Cuales son las formaciones geologicas con mayor interes para exploracion de hidrocarburos segun el estudio?
+¿Que informacion geomorfologica se incluye en la cartografia del contrato 463-2021?
+¿Cuales fueron los productos entregados en formato GIS (shapefiles, geodatabases)?
+¿Que recomendaciones de exploracion se derivan del estudio geologico del contrato?
+¿Cuales son las conclusiones principales del contrato 463-2021 sobre la geologia regional del area?

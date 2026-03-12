@@ -1,0 +1,38 @@
+[
+  {
+    "index": 1,
+    "question": "Para el pozo CANO NEGRO 1, indica compania, UWI/API, campo, pais, provincia y rango MD (inicio-fin) con unidad. Incluye la(s) cita(s) usada(s).",
+    "answer": "**Respuesta:**\n\n* **Compañía:** OXY\n* **UWI:** CNEG0001 (No se encontró API en los metadatos proporcionados)\n* **Campo:** WILDCAT\n* **País:** COLOMBIA\n* **Provincia:** CASANARE (solo disponible en uno de los archivos, asumiendo pertinencia al pozo CANO NEGRO 1)\n* **Rango MD:** \n\t+ Inicio: 2340.0 FT (desde el archivo \"CANO NEGRO 1_metadata\")\n\t+ Fin: 2580.0 FT (desde el archivo \"CANO NEGRO 1_metadata\")\n\n**Citas usadas:**\n* \"CANO NEGRO 1_metadata\" para Compañía, UWI, Campo, País, Provincia (Casanare) y Rango MD (inicio-fin en FT).\n* Nota: La provincia \"Casanare\" se asume para el pozo CANO NEGRO 1 basándose en la información proporcionada en uno de los archivos, aunque no se confirmó en todos los metadatos. Para otros parámetros, se utilizaron los datos más relevantes o únicos disponibles en los archivos proporcionados.",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 4.387,
+    "error": ""
+  },
+  {
+    "index": 2,
+    "question": "Para el pozo CANO NEGRO 1, enumera al menos 10 curvas con su unidad exactamente como aparece en la metadata LAS. Incluye la(s) cita(s) usada(s).",
+    "answer": "**Respuesta:**\n\nBasado en la metadata proporcionada para el pozo CANO NEGRO 1 (considerando las diferentes entradas de metadatos):\n\n1. **DEPTH** (FT)\n2. **VSH** (DEC)\n3. **GR** (GAPI)\n4. **DEPT** (Current Depth, ft)\n5. **GR** (Gamma Ray, gAPI)\n6. **CAL** (sin unidad especificada, pero mencionada en curvas registradas)\n7. **MINV** (sin unidad especificada, pero mencionada en curvas registradas)\n8. **HDEV** (deg)\n9. **LN** (Long Normal, sin unidad especificada pero mencionada)\n10. **DEPT** (Current Depth, ft) - Mencionado en múltiples entradas\n\n**Citas usadas (referencias a los archivos de metadatos):**\n\n* **CANO NEGRO 1_metadata.md** para: DEPTH, VSH, GR (GAPI)\n* **13_CANO-NEGRO-1_13863_R1-1_metadata.md** para: DEPT, GR (Gamma Ray, gAPI)\n* **13_CANO-NEGRO-1_13861_RN1_metadata.md** para: CAL\n* **13_CANO-NEGRO-1_DENS13863_RN1_metadata.md** para: MINV\n* **13_CANO-NEGRO-1_13864_RN1C_metadata.md** para: HDEV\n* **02_CANO-NEGRO-1._81223_RN1B_metadata.md** para: LN\n* **Múltiples archivos** para: DEPT (Current Depth, ft), GR (en diferentes variantes)",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 5.726,
+    "error": ""
+  },
+  {
+    "index": 3,
+    "question": "Con base en la metadata LAS de INF_VALLE_LUNAR (LAS Files), lista los nombres de pozos disponibles y para cada uno indica pais y provincia/estado cuando exista en la evidencia. Incluye la(s) cita(s) usada(s).",
+    "answer": "**Respuesta:**\n\n**Pozos Disponibles en INF_VALLE_LUNAR (LAS Files):**\n\n1. **ST RO-10**\n\t* **País:** COLOMBIA\n\t* **Provincia/Estado:** VICHADA\n\t* **Cita:** `ST RO 10_metadata.md`\n2. **EL MIEDO 2**\n\t* **País:** COLOMBIA\n\t* **Provincia/Estado:** VICHADA\n\t* **Cita:** `EL MIEDO 2_metadata.md`\n3. **ST RO-12**\n\t* **País:** COLOMBIA\n\t* **Provincia/Estado:** VICHADA\n\t* **Cita:** `ST RO 12_metadata.md`\n4. **EL MIEDO-4**\n\t* **País:** COLOMBIA\n\t* **Provincia/Estado:** RONDON\n\t* **Cita:** `EL MIEDO 4_metadata.md`\n5. **EL MIEDO 5**\n\t* **País:** COLOMBIA\n\t* **Provincia/Estado:** CASANARE\n\t* **Cita:** `EL MIEDO 5_metadata.md`\n6. **PICA PICO-1**\n\t* **País:** COLOMBIA\n\t* **Provincia/Estado:** CASANARE\n\t* **Cita:** `PICA PICO 1_metadata.md`\n7. **EL MIEDO 1**\n\t* **País:** COLOMBIA\n\t* **Provincia/Estado:** VICHADA\n\t* **Cita:** `EL MIEDO 1_metadata.md`\n8. **CANO NEGRO 1**\n\t* **País:** COLOMBIA\n\t* **Provincia/Estado:** CASANARE\n\t* **Cita:** `CANO NEGRO 1_metadata.md`\n9. **CANO NEGRO-1** (Entrada adicional, posiblemente duplicado)\n\t* **País:** COLOMBIA\n\t* **Provincia/Estado:** (",
+    "citations_count": 0,
+    "citations": {
+      "total_results": 0,
+      "results": []
+    },
+    "latency_sec": 6.878,
+    "error": ""
+  }
+]

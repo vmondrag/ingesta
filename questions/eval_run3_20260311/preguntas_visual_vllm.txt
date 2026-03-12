@@ -1,0 +1,19 @@
+# Preguntas de Evaluacion Visual VLLM - Run 3
+# Objetivo: Evaluar que el RAG recupere y razone sobre contenido
+#           que SOLO existe gracias a la interpretacion VLLM de imagenes
+# Modelo: nvidia/Llama-3.3-Nemotron-Super-49B-v1.5
+# Fecha: 2026-03-11
+#
+# Estas preguntas NO pueden responderse sin la capa visual VLLM.
+# Si el modelo responde con datos especificos, confirma que:
+#   1. El VLLM (Qwen3-VL:235b) interpreto correctamente las imagenes
+#   2. La ingesta preservo la informacion visual como texto
+#   3. El RAG recupera y rankea estos documentos visuales
+#   4. El LLM (Nemotron-49B) razona sobre datos extraidos de figuras
+# ============================================================================
+
+Segun los mapas de profundidad del basamento generados por G2 Seismic en el contrato 2072122_2007, tanto en tiempo (TWT con intervalo de contorno de 50 ms) como en profundidad (PSDM con intervalo de 500 pies): (a) cual es el rango de profundidades del basamento reportado en el mapa PSDM y que sistema de coordenadas utiliza, (b) que estructuras geologicas y fallas se identifican en el mapa del Cretacico en profundidad (CI 500 ft), y (c) como se comparan los mapas en tiempo (TWT) del basamento versus los del Cretacico en terminos de intervalos de contorno y complejidad estructural? Cite los mapas especificos (BasamentoPSDM, Basamento TWT, Cretacico DEPTH, Cretacico TWT) como fuentes documentales.
+
+A partir de los mapas de distribucion de topes geologicos del Anexo 1 del contrato 236_2021 (ANH-SGC, Evaluacion de la Cuenca Paleozoica de Colombia Fase 3): (a) describa que rangos de profundidad en pies se reportan para los pozos con topes del basamento en la cuenca de los Llanos, (b) que pozos especificos aparecen identificados en el mapa de topes del Neoproterozoico y a que profundidades se encuentran (mencione CHIGUIRO-1 y RONCON-1 si los datos estan disponibles), (c) como varia la distribucion espacial de pozos desde el Cambrico hasta el Ordovicico Inferior segun las figuras 3 y 4 del mismo anexo, y (d) que implicaciones tiene esta distribucion para la prospeccion de cuencas paleozoicas en Colombia? Referencie los mapas y figuras especificas del Anexo 1.
+
+Utilizando los mapas de velocidades sismicas de las Secuencias 2 a 7 del Programa Sismico Montes de Maria 2013 (Anexos 15 a 20 del contrato 203_2012, UTEXPLORASUR), y los mapas isocoros de espesor de areniscas del Grupo Real Medio en las cuencas VMM y VSM del contrato 058_2013 (Ecopetrol, Anexo 2.3.18): (a) describa como varian las velocidades sismicas entre las secuencias 2 y 7 en Montes de Maria segun la codificacion cromatica de los mapas, indicando que pozos exploratorios clave aparecen referenciados (BARU-1, CORRALITO-1, GUAMO-1, BALSAMO-2), (b) que ambientes de deposito identifica el mapa isocoro del Grupo Real Medio y que rango de espesores de areniscas reporta (0 a 25 metros), y (c) considerando que ambos tipos de mapa (velocidades y espesores) fueron interpretados exclusivamente a partir de contenido visual de los PDFs, evalue si la informacion extraida es suficientemente detallada para sustentar decisiones exploratorias, o si requiere complementarse con datos adicionales. Cite los anexos y figuras especificos de cada contrato.

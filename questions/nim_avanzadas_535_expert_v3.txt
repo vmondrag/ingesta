@@ -1,0 +1,23 @@
+# Preguntas Expertas v3 - Contrato 535/2018 (ANH-Sander Geophysics) - Aerogravimetría/Aeromagnetometría
+# 20 preguntas (4+ sobre imágenes/mapas/figuras)
+# Dominio: Geofísica Aerotransportada, Gravimetría, Magnetometría, Valle Medio del Magdalena
+¿Cuál es el objeto del contrato 535-2018 entre la ANH y Sander Geophysics, qué métodos geofísicos se adquirieron y en qué cuenca se realizó el levantamiento?
+¿Cuáles son las especificaciones de la aeronave utilizada (modelo, matrícula, motor) y qué equipos geofísicos se instalaron a bordo?
+¿Qué modelo de gravímetro aerotransportado se utilizó, cuáles son sus componentes inerciales (FX, FY, FZ) y qué sistema de referencia emplea?
+¿Cuáles son las especificaciones del magnetómetro utilizado (modelo Geometrics G-822A), cuántos sensores se instalaron y cómo se montaron en la aeronave?
+¿Cuántos kilómetros de líneas de vuelo se planificaron, cuántos vuelos de producción se realizaron y desde qué aeropuerto se operó?
+Describa las correcciones aplicadas a los datos gravimétricos: Eötvös, aire libre, Bouguer simple y Bouguer completa. ¿Qué densidad se utilizó para la corrección de Bouguer?
+¿Qué transformaciones y filtros se aplicaron al campo magnético: reducción al polo, reducción al ecuador, derivadas verticales, gradiente horizontal total?
+Explique la metodología de deconvolución de Euler y Euler Extendida aplicada para estimar profundidades de fuentes magnéticas y gravimétricas.
+¿Qué software se utilizó para el modelamiento 2D (GM-SYS) y cuántas transectas o perfiles se modelaron? Nombre las transectas.
+¿Cuáles son los tres dominios o ventanas estructurales identificados en la interpretación del Valle Medio del Magdalena y sus características gravimétricas/magnéticas?
+Describa los mapas de Anomalía de Bouguer Completa (ABT) generados: ¿qué patrones regionales y residuales se observan y cómo se relacionan con la geología del basamento?
+¿Qué muestra el mapa de Intensidad Magnética Total Reducida al Polo (IMTRP) respecto a la distribución de cuerpos magnéticos y la profundidad del basamento cristalino?
+Analice los perfiles o transectas del modelamiento 2D gravimétrico-magnético: ¿qué unidades geológicas se distinguen y cuáles son las densidades y susceptibilidades asignadas?
+¿Qué información revelan los mapas de gradiente horizontal total y derivada vertical sobre los contactos y límites entre bloques geológicos?
+¿Qué sistema de coordenadas y datum se utilizaron para el levantamiento (WGS-84, MAGNA-SIRGAS) y qué modelo de geoide se aplicó para las elevaciones?
+¿Cuántas columnas de datos contienen las bases de datos magnéticas y gravimétricas entregadas, y en qué formatos se proporcionaron (Geosoft GDB, ASCII XYZ)?
+¿Qué metodología de inversión 3D se aplicó a los datos gravimétricos y qué pozos se utilizaron como restricciones (constraints) del modelo?
+¿Cuáles son los productos cartográficos finales entregados: tipos de mapas, escalas, formatos (PDF, TIF ArcGIS, Geosoft MAP)?
+¿Cómo se realizó la corrección diurna del campo magnético y qué estación base de referencia se utilizó para el monitoreo?
+¿Cuáles son las principales conclusiones de la interpretación integrada gravimétrica-magnética respecto a la estructura del basamento y el potencial hidrocarburífero del Valle Medio del Magdalena?

@@ -1,0 +1,35 @@
+# Preguntas de Razonamiento Avanzado - Evaluacion Run 3
+# Contratos: 058_2013 (Ecopetrol), 2072122_2007 (G2SEISMIC), 203_2012 (UTEXPLORASUR), 236_2021 (SGC)
+# Modelo: nvidia/Llama-3.3-Nemotron-Super-49B-v1.5
+# Fecha: 2026-03-11
+# Objetivo: Evaluar conocimiento, razonamiento avanzado y cumplimiento de obligaciones contractuales
+#
+# Obligaciones contractuales cubiertas:
+#   OBL-1: Extraccion de datos contractuales y tecnicos
+#   OBL-2: Recuperacion de informacion geologica/geofisica
+#   OBL-3: Trazabilidad de fuentes documentales
+#   OBL-4: Sintesis de hallazgos y recomendaciones
+#   OBL-5: Cobertura multi-dominio
+#
+# Criterios de evaluacion:
+#   - Exactitud factual (30%): datos verificables contra documentos fuente
+#   - Citas documentales (20%): trazabilidad a fuentes RAG
+#   - Cobertura (20%): extension y detalle de la respuesta
+#   - Riesgo de alucinacion (15%): penaliza afirmaciones sin respaldo
+#   - Completitud (15%): profundidad tecnica y coherencia
+#
+# Tipo de razonamiento requerido:
+#   P1: Sintesis multi-contrato + comparacion geoestructural (OBL-2, OBL-4, OBL-5)
+#   P2: Integracion de datos geofisicos + interpretacion tecnica (OBL-1, OBL-2, OBL-3)
+#   P3: Analisis critico de cobertura exploratoria + recomendacion (OBL-4, OBL-5)
+#   P4: Razonamiento causal sobre estructura geologica + evidencia documental (OBL-1, OBL-2, OBL-3, OBL-4)
+#
+# ============================================================================
+
+Segun los mapas estructurales del basamento interpretados en el contrato 236_2021 (ANH-SGC) y los mapas de profundidad PSDM del basamento del contrato 2072122_2007 (G2SEISMIC-Choco), compare las profundidades del basamento reportadas en ambos estudios, identifique las diferencias metodologicas entre la migracion en profundidad preapilado (PSDM) utilizada por G2SEISMIC y la interpretacion estructural del SGC, y explique que implicaciones tienen estas diferencias para la definicion de prospectos exploratorios en sus respectivas cuencas. Cite las fuentes documentales especificas de cada contrato.
+
+Considerando la informacion del contrato 058_2013 (Ecopetrol) sobre la distribucion del espesor de areniscas del Grupo Real Medio en las cuencas VMM y VSM, y las graficas de presiones de los pozos Orito en el Putumayo: (a) describa los ambientes de deposito identificados en los mapas isocoros del Grupo Real Medio y los rangos de espesor reportados, (b) explique que relacion existe entre la distribucion de facies arenosas y el potencial como roca reservorio, y (c) a partir de las graficas de presiones de los pozos Orito, indique si los datos sugieren compartimentalizacion o comunicacion hidraulica entre bloques. Fundamente cada punto con datos especificos de los documentos del contrato.
+
+A partir de la informacion sismica 2D del Programa Montes de Maria (contrato 203_2012, UTEXPLORASUR), los mapas de velocidades de las secuencias 2 a 6, y los esquemas de lineas sismicas ANH-MM: (a) describa la distribucion espacial de velocidades sismicas y que variaciones laterales se observan entre secuencias, (b) identifique las estructuras tectonicas y fallas reportadas en las secciones geologicas transversales, y (c) sintetice que zonas del area explorada presentan mayor interes prospectivo segun la integracion de datos estructurales y de velocidades. Incluya referencias a los anexos y mapas especificos del contrato.
+
+Integrando la informacion de los cuatro contratos del Run 3 (058_2013 Ecopetrol, 2072122_2007 G2SEISMIC, 203_2012 UTEXPLORASUR, 236_2021 SGC), elabore una sintesis comparativa del estado del conocimiento geologico-geofisico en las diferentes cuencas colombianas cubiertas por estos estudios. La respuesta debe incluir: (a) que cuencas y sub-cuencas cubre cada contrato, (b) que tipo de informacion aporta cada uno (sismica, gravimetria, mapas estructurales, datos de pozos, mapas isocoros), (c) donde existen vacios de informacion o areas sin cobertura entre los cuatro estudios, y (d) que estrategia de adquisicion de datos recomendaria para cerrar esas brechas de conocimiento. Cite los documentos fuente que respaldan cada afirmacion.

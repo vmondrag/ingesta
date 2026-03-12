@@ -1,0 +1,25 @@
+# Preguntas Experto Geologo - Contrato 060/2005 (v3 - 20 preguntas)
+# Programa Sismico CHOCO 2D 2005 - Cuenca Atrato-San Juan
+# ANH - BGP Inc. Sucursal Colombia
+# Incluye 4+ preguntas sobre imagenes (secciones sismicas, mapas, perfiles)
+# Cada pregunta tiene respuesta verificable en documentos ingestados.
+¿Cuál fue el objeto contractual del Contrato 060 de 2005 entre la ANH y BGP Inc. Sucursal Colombia, en qué cuenca se ejecutó el programa sísmico CHOCO 2D y cuál fue el valor estimado del contrato? Cita las fuentes documentales.
+¿Cuántas líneas sísmicas 2D se adquirieron en el Programa Sísmico CHOCO 2D 2005, cuáles fueron sus nombres (ANH-CHBN-2005-XX) y cuántos kilómetros totales se registraron efectivamente?
+¿Cuáles fueron los parámetros de adquisición sísmica del programa CHOCO 2D: espaciamiento entre receptores, espaciamiento entre fuentes, número de canales, cubrimiento (fold) nominal y equipo de registro utilizado?
+Según el Informe Geológico Final, ¿qué formaciones geológicas se identificaron en el área del programa sísmico CHOCO 2D? Describe la columna estratigráfica desde el basamento (Complejo Santa Cecilia-La Equis) hasta los depósitos recientes.
+¿Qué características litológicas presenta la Formación Iro según las estaciones de campo y qué evidencia de hidrocarburos (chert con petróleo seco) se encontró en la estación L02-37?
+Según el Reporte Bioestratigráfico de PALEOSEDES LTDA, ¿qué edades se determinaron para los tres segmentos de la Formación Iro y qué foraminíferos planctónicos clave se utilizaron para la datación?
+¿Por qué no se identificó el Oligoceno en la secuencia estratigráfica de la Formación Iro y qué implicaciones tiene esta ausencia para la evolución geológica de la Cuenca Atrato-San Juan?
+Describe el procesamiento sísmico realizado en el centro de procesamiento de BGP CNPC en Houston. ¿Qué velocidad se empleó para la corrección de elevación (Vo), cuál fue el datum final y qué método de migración post-stack se utilizó?
+¿Cuáles fueron las principales dificultades encontradas durante el procesamiento sísmico y por qué el informe recomienda la exploración sísmica 3D para las zonas de fallas de cabalgamiento?
+¿Qué secciones sísmicas de apilado bruto (brute stack) se generaron como imágenes PNG durante la fase de adquisición de campo y qué líneas representan? Describe qué información aportan estas imágenes de control de campo.
+¿Qué mapas base a escala 1:100,000 se produjeron como parte del Informe Geológico Final? Describe el Mapa de Base Cartográfica, el Mapa de Estaciones y Muestras, y el Mapa Geológico regional.
+¿Qué perfiles geológicos con planta a escala 1:25,000 se elaboraron para cada línea sísmica y cuántas planchas se requirieron para la Línea ANH-CHBN-2005-01 que fue la más extensa (117.2 km)?
+¿Cuántas secciones sísmicas procesadas finales (Final Stack y Post-Stack Migration) se entregaron como imágenes TIF y qué representan los archivos numerados 0297763 a 0297772?
+¿Qué situación de seguridad y orden público obligó a la suspensión definitiva de 34 km de la línea ANH-CHBN-2005-08 según el Otrosí No. 1? Describe los incidentes de secuestros, asesinato de personal de BGP y actividad de grupos armados.
+Según el Estudio de Conveniencia y Oportunidad (ECO 060 de 2005), ¿cuál fue la justificación técnica de la ANH para contratar la adquisición sísmica 2D en el Chocó y qué objetivos exploratorios se buscaban?
+¿Cuáles son los datos estructurales (rumbo/buzamiento) más representativos medidos en la Formación Iro y en el Complejo Santa Cecilia-La Equis? ¿Qué estilo estructural dominante se infiere de estos datos?
+¿Qué niveles de retrabajamiento (reworking) de microfósiles identificó el estudio bioestratigráfico y qué condiciones de anoxia y alta productividad orgánica se documentaron en la Formación Iro?
+¿Cuáles fueron los entregables finales al Banco de Información Petrolera (EPIS) según los transmittals EPIS066-1255 y EPIS066-3000? Incluye los formatos de las secciones sísmicas y datos digitales.
+Según el Contrato Adicional No. 01, ¿por qué se extendió el plazo de ejecución en 10 días calendario y cuál fue la fecha final de culminación del contrato?
+Con base en toda la información del programa sísmico CHOCO 2D 2005, propón tres zonas prospectivas prioritarias para exploración de hidrocarburos en la Cuenca Atrato-San Juan, indicando para cada una: la evidencia geológica/geofísica, el tipo de trampa esperada, la formación objetivo y el nivel de incertidumbre.

@@ -1,0 +1,1734 @@
+{
+  "generated_at": "2026-02-26T21:44:55+00:00",
+  "list_file": "/home/user/ingesta/LISTA_INGESTA_SRV_RAG.md",
+  "config": {
+    "top_n": 20,
+    "min_value_score": 4,
+    "vision_threshold": 5,
+    "repo_base": "/mnt/RepositorioGG/Contratos VT/"
+  },
+  "summary": {
+    "total_contracts": 7,
+    "total_pdfs_scanned": 3325,
+    "critical_pdfs": 227,
+    "high_pdfs": 2152,
+    "vision_candidates": 236
+  },
+  "contracts": [
+    {
+      "contract_id": "023_2009",
+      "contract_name": "023_2009_CV_INVEMAR",
+      "domain": "generic",
+      "total_pdfs": 3,
+      "critical": 0,
+      "high": 3,
+      "medium": 0,
+      "vision_required": 3,
+      "top_docs": [
+        {
+          "filename": "atlas_pesquero_pacifico-Tomo 2 .pdf",
+          "info_value": 7,
+          "vision_score": 5,
+          "combined": 12,
+          "tier": "high"
+        },
+        {
+          "filename": "ITF_ANH_Caladeros_de_pesca_ANH.pdf",
+          "info_value": 6,
+          "vision_score": 5,
+          "combined": 11,
+          "tier": "high"
+        },
+        {
+          "filename": "Atlas_pesquero_Caribe.pdf",
+          "info_value": 5,
+          "vision_score": 5,
+          "combined": 10,
+          "tier": "high"
+        }
+      ]
+    },
+    {
+      "contract_id": "BLOQUE_MORICHE",
+      "contract_name": "BLOQUE_MORICHE",
+      "domain": "generic",
+      "total_pdfs": 2,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": [
+        {
+          "filename": "b5695bcc887d2fd6cfdb9e68c49a2af6.pdf",
+          "info_value": -3,
+          "vision_score": 3,
+          "combined": 0,
+          "tier": "low"
+        },
+        {
+          "filename": "8fc1c5fdfb1b728ef3e009ed5e98102b.pdf",
+          "info_value": -3,
+          "vision_score": 1,
+          "combined": -2,
+          "tier": "low"
+        }
+      ]
+    },
+    {
+      "contract_id": "BLOQUE_PUT_6",
+      "contract_name": "BLOQUE_PUT_6",
+      "domain": "generic",
+      "total_pdfs": 1,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": [
+        {
+          "filename": "Carta remisoria PUT 6.pdf",
+          "info_value": -3,
+          "vision_score": 1,
+          "combined": -2,
+          "tier": "low"
+        }
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "contract_name": "ORGANIZADO_144_2014_CT_ANH_COSLIMH2014",
+      "domain": "generic",
+      "total_pdfs": 2420,
+      "critical": 101,
+      "high": 1979,
+      "medium": 245,
+      "vision_required": 161,
+      "top_docs": [
+        {
+          "filename": "INFORME_FINAL ANH-PIEDRAS BLANCAS-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-EL PABILO-1 .pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-VILLA NUEVA-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-CONUCO-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-LA CANTERA-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-SAN CAYETANO-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-EL PABILO-1 .pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-LA CANTERA-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-CONUCO-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-VILLA NUEVA-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-SAN CAYETANO-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL ANH-PIEDRAS BLANCAS-1.pdf",
+          "info_value": 11,
+          "vision_score": 5,
+          "combined": 16,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH_BUC_2014_0320(ANH-LA LOMA-2).pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH_BUC_2014_0318(ANH-LA LOMA-1).pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "ANH-PIEDRABLANCA-1.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        },
+        {
+          "filename": "PIEDRABLANCA 2.pdf",
+          "info_value": 10,
+          "vision_score": 5,
+          "combined": 15,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "225_2015",
+      "contract_name": "ORGANIZADO_225_2015_CT_ANH_GEOPROCESADOS",
+      "domain": "generic",
+      "total_pdfs": 62,
+      "critical": 8,
+      "high": 3,
+      "medium": 39,
+      "vision_required": 9,
+      "top_docs": [
+        {
+          "filename": "Anexo_2_INFORME DE ELABORACIÓN DEL MAPA DE CALIDAD.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "INF_DE_PROCES_CARIBE_COLOMBIANO_2015.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME DE PROCESAMIENTO CARIBE Geo Dic2015.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo_2_INFORME DE ELABORACIÓN DEL MAPA DE CALIDAD.pdf",
+          "info_value": 9,
+          "vision_score": 5,
+          "combined": 14,
+          "tier": "critical"
+        },
+        {
+          "filename": "Pres_Caribe_Col_2D_Interpretacion.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo_1_Caribe Colombiano_Informe_Interpretacion_Sismica_2D.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "Anexo_1_Caribe Colombiano_Informe_Interpretacion_Sismica_2D.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "1. Presentación Geoprocesados_Caribe_Colombiano_2D_Interpretacion.pdf",
+          "info_value": 9,
+          "vision_score": 3,
+          "combined": 12,
+          "tier": "critical"
+        },
+        {
+          "filename": "PRES FINAL PROC CARIBE OFFSHORE.pdf",
+          "info_value": 6,
+          "vision_score": 5,
+          "combined": 11,
+          "tier": "high"
+        },
+        {
+          "filename": "1. PRESENTACIÓN FINAL PROCESAMIENTO CARIBE OFFSHORE.pdf",
+          "info_value": 6,
+          "vision_score": 5,
+          "combined": 11,
+          "tier": "high"
+        },
+        {
+          "filename": "Anexo_1_Caribe _Inf_Interp_Sismica_2D.pdf",
+          "info_value": 7,
+          "vision_score": 3,
+          "combined": 10,
+          "tier": "high"
+        },
+        {
+          "filename": "Mapa_volumen.pdf",
+          "info_value": 3,
+          "vision_score": 5,
+          "combined": 8,
+          "tier": "medium"
+        },
+        {
+          "filename": "Mapa_Calidad_Plioceno.pdf",
+          "info_value": 4,
+          "vision_score": 3,
+          "combined": 7,
+          "tier": "medium"
+        },
+        {
+          "filename": "Mapa_plioceno_tiempo.pdf",
+          "info_value": 4,
+          "vision_score": 3,
+          "combined": 7,
+          "tier": "medium"
+        },
+        {
+          "filename": "Mapa_Localizacion.pdf",
+          "info_value": 3,
+          "vision_score": 3,
+          "combined": 6,
+          "tier": "medium"
+        },
+        {
+          "filename": "Mapa_Calidad_Plioceno.pdf",
+          "info_value": 3,
+          "vision_score": 3,
+          "combined": 6,
+          "tier": "medium"
+        },
+        {
+          "filename": "Mapa_volumen.pdf",
+          "info_value": 3,
+          "vision_score": 3,
+          "combined": 6,
+          "tier": "medium"
+        },
+        {
+          "filename": "Mapa_fold.pdf",
+          "info_value": 3,
+          "vision_score": 3,
+          "combined": 6,
+          "tier": "medium"
+        },
+        {
+          "filename": "Mapa_fondo_marino.pdf",
+          "info_value": 3,
+          "vision_score": 3,
+          "combined": 6,
+          "tier": "medium"
+        },
+        {
+          "filename": "Mapa_Calidad_Discordancia.pdf",
+          "info_value": 3,
+          "vision_score": 3,
+          "combined": 6,
+          "tier": "medium"
+        }
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "contract_name": "ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS",
+      "domain": "generic",
+      "total_pdfs": 833,
+      "critical": 118,
+      "high": 166,
+      "medium": 218,
+      "vision_required": 99,
+      "top_docs": [
+        {
+          "filename": "INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_contrato_646-2023_subproyecto2_carpintero_3D_2008.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_No3_contrato_646-2023_FUERTE_NORTE_3D_2007.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_DE_REPROCESAMIENTO_SAMAN_3D-2007.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_carpintero_3D_2008.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_INTEGRACION.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME INTEGRACION RESULTADOS-CARPINTERO.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_FUERTE NORTE 3D-2007.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_DE_REPROCESAMIENTO_SAMAN_3D-2007.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "INFORME INTEGRACION RESULTADOS SAMAN.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "Informe final de interpretación sísmica en Samán3D_18Dic_23.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "SAMAN 3D-2007_CTO 646-2023_OBS.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        },
+        {
+          "filename": "SAMAN 3D-2007_CTO 646-2023_LS.pdf",
+          "info_value": 12,
+          "vision_score": 5,
+          "combined": 17,
+          "tier": "critical"
+        }
+      ]
+    },
+    {
+      "contract_id": "SOL_3227",
+      "contract_name": "SOL-3227",
+      "domain": "generic",
+      "total_pdfs": 4,
+      "critical": 0,
+      "high": 1,
+      "medium": 1,
+      "vision_required": 0,
+      "top_docs": [
+        {
+          "filename": "LaLuna_ElPilon3D_2021_Processing_Report.pdf",
+          "info_value": 6,
+          "vision_score": 4,
+          "combined": 10,
+          "tier": "high"
+        },
+        {
+          "filename": "INFORMACIÓN DE SOPORTE PILÓN 3D.pdf",
+          "info_value": 3,
+          "vision_score": 4,
+          "combined": 7,
+          "tier": "medium"
+        },
+        {
+          "filename": "103256990000186.pdf",
+          "info_value": 2,
+          "vision_score": 4,
+          "combined": 6,
+          "tier": "low"
+        },
+        {
+          "filename": "LaLuna_ElPilon3D_2021_Processing_Report.pdf",
+          "info_value": 1,
+          "vision_score": 4,
+          "combined": 5,
+          "tier": "low"
+        }
+      ]
+    }
+  ],
+  "global_top_documents": [
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-PIEDRAS BLANCAS-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/Piedrablanca-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-PIEDRAS BLANCAS-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/Piedrablanca-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-PIEDRAS BLANCAS-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 47,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:47",
+        "rich_desc",
+        "meta:análisis,informe",
+        "size:207MB",
+        "pdf",
+        "low_dens:1095"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/Juan de Acosta-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/Juan de Acosta-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 47,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:47",
+        "rich_desc",
+        "meta:informe",
+        "size:220MB",
+        "pdf",
+        "low_dens:1096"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-EL PABILO-1 .pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/El Pabilo-1/Informe Final de Geologia e Ingenieria/INFORME_FINAL ANH-EL PABILO-1 .pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/El Pabilo-1/Informe Final de Geologia e Ingenieria/INFORME_FINAL ANH-EL PABILO-1 .pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 49,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:49",
+        "rich_desc",
+        "meta:análisis,informe",
+        "size:205MB",
+        "pdf",
+        "low_dens:1052"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/El Pabilo-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/El Pabilo-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 47,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:47",
+        "rich_desc",
+        "meta:informe",
+        "size:220MB",
+        "pdf",
+        "low_dens:1096"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-VILLA NUEVA-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/Villanueva-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-VILLA NUEVA-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/Villanueva-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-VILLA NUEVA-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 46,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:46",
+        "rich_desc",
+        "meta:anexo,análisis,informe",
+        "size:298MB",
+        "pdf",
+        "low_dens:1122"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-CONUCO-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/Conuco-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-CONUCO-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/Conuco-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-CONUCO-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 48,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:48",
+        "rich_desc",
+        "meta:informe",
+        "size:424MB",
+        "pdf",
+        "low_dens:1074"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-LA CANTERA-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/La Cantera-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-LA CANTERA-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/La Cantera-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-LA CANTERA-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 49,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:49",
+        "rich_desc",
+        "meta:informe",
+        "size:228MB",
+        "pdf",
+        "low_dens:1048"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-SAN CAYETANO-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/San Cayetano-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-SAN CAYETANO-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/1-Pozos/San Cayetano-1/Informe Final/A_INFORME FINAL/INFORME_FINAL ANH-SAN CAYETANO-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 49,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:49",
+        "rich_desc",
+        "meta:análisis,informe",
+        "size:219MB",
+        "pdf",
+        "low_dens:1048"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-EL PABILO-1 .pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10269841/144-ANH-2014/Informe Final de Geología e Ingeniería/ANH-EL PABILO 1/INFORME_FINAL ANH-EL PABILO-1 .pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10269841/144-ANH-2014/Informe Final de Geología e Ingeniería/ANH-EL PABILO 1/INFORME_FINAL ANH-EL PABILO-1 .pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 49,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:49",
+        "rich_desc",
+        "meta:análisis,informe",
+        "size:205MB",
+        "pdf",
+        "low_dens:1052"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-LA CANTERA-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/05-LA CANTERA-1/A_INFORME FINAL/INFORME_FINAL ANH-LA CANTERA-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/05-LA CANTERA-1/A_INFORME FINAL/INFORME_FINAL ANH-LA CANTERA-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 49,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:49",
+        "rich_desc",
+        "meta:informe",
+        "size:228MB",
+        "pdf",
+        "low_dens:1049"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-CONUCO-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/01-CONUCO-1/A_INFORME FINAL/INFORME_FINAL ANH-CONUCO-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/01-CONUCO-1/A_INFORME FINAL/INFORME_FINAL ANH-CONUCO-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 48,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:48",
+        "rich_desc",
+        "meta:análisis,informe",
+        "size:424MB",
+        "pdf",
+        "low_dens:1074"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/02-JUAN DE ACOSTA-1/A_INFORME FINAL/INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/02-JUAN DE ACOSTA-1/A_INFORME FINAL/INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 47,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:47",
+        "rich_desc",
+        "meta:anexo,informe,report",
+        "size:220MB",
+        "pdf",
+        "low_dens:1096"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-VILLA NUEVA-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/04-VILLANUEVA-1/A_INFORME FINAL/INFORME_FINAL ANH-VILLA NUEVA-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/04-VILLANUEVA-1/A_INFORME FINAL/INFORME_FINAL ANH-VILLA NUEVA-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 46,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:46",
+        "rich_desc",
+        "meta:análisis,informe",
+        "size:298MB",
+        "pdf",
+        "low_dens:1122"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-SAN CAYETANO-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/06-SAN CAYETANO/A_INFORME FINAL/INFORME_FINAL ANH-SAN CAYETANO-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/06-SAN CAYETANO/A_INFORME FINAL/INFORME_FINAL ANH-SAN CAYETANO-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 49,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:49",
+        "rich_desc",
+        "meta:informe,resultado",
+        "size:219MB",
+        "pdf",
+        "low_dens:1048"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/03-EL PABILO-1/A_INFORME FINAL/INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/03-EL PABILO-1/A_INFORME FINAL/INFORME_FINAL ANH-JUAN DE ACOSTA-1.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 47,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:47",
+        "rich_desc",
+        "meta:informe",
+        "size:220MB",
+        "pdf",
+        "low_dens:1096"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/CARPINTERO_3D_2008_PROCESO/3.INTERPRETACION/01_INFORME/INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/CARPINTERO_3D_2008_PROCESO/3.INTERPRETACION/01_INFORME/INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 115,
+      "reasons": [
+        "high_value:informe_final,interpretacion",
+        "dir:5",
+        "low:contrato",
+        "pages:115",
+        "rich_desc",
+        "meta:análisis,estudio,evaluación",
+        "size:11MB",
+        "pdf",
+        "low_dens:444"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_contrato_646-2023_subproyecto2_carpintero_3D_2008.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/CARPINTERO_3D_2008_PROCESO/1.PROCESAMIENTO/1.INFORME_PROCESO/INFORME_FINAL_contrato_646-2023_subproyecto2_carpintero_3D_2008.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/CARPINTERO_3D_2008_PROCESO/1.PROCESAMIENTO/1.INFORME_PROCESO/INFORME_FINAL_contrato_646-2023_subproyecto2_carpintero_3D_2008.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 66,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:66",
+        "rich_desc",
+        "meta:análisis,informe,resultado",
+        "size:35MB",
+        "pdf",
+        "low_dens:774"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/CARPINTERO_3D_2008_PROCESO/4.INVERSION_AVO/01_INFORMES/INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/CARPINTERO_3D_2008_PROCESO/4.INVERSION_AVO/01_INFORMES/INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 115,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:115",
+        "rich_desc",
+        "meta:análisis,estudio,evaluación",
+        "size:11MB",
+        "pdf",
+        "low_dens:444"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_No3_contrato_646-2023_FUERTE_NORTE_3D_2007.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/1.PROCESAMIENTO/1.INFORME_PROCESO/INFORME_FINAL_No3_contrato_646-2023_FUERTE_NORTE_3D_2007.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/1.PROCESAMIENTO/1.INFORME_PROCESO/INFORME_FINAL_No3_contrato_646-2023_FUERTE_NORTE_3D_2007.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 60,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:60",
+        "rich_desc",
+        "meta:análisis,informe",
+        "size:10MB",
+        "pdf",
+        "low_dens:852"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/3.SAMAN_3D/3.INTERPRETACION/01_INFORME/INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023/INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/3.SAMAN_3D/3.INTERPRETACION/01_INFORME/INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023/INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 92,
+      "reasons": [
+        "high_value:informe_final,interpretacion",
+        "dir:5",
+        "low:contrato",
+        "pages:92",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "size:14MB",
+        "pdf",
+        "low_dens:557"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/3.SAMAN_3D/3.INTERPRETACION/01_INFORME/INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023/INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/3.SAMAN_3D/3.INTERPRETACION/01_INFORME/INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023/INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 92,
+      "reasons": [
+        "high_value:informe_final,interpretacion",
+        "dir:5",
+        "low:contrato",
+        "pages:92",
+        "rich_desc",
+        "meta:análisis,estudio,evaluación",
+        "size:14MB",
+        "pdf",
+        "low_dens:557"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_DE_REPROCESAMIENTO_SAMAN_3D-2007.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/3.SAMAN_3D/1.PROCESAMIENTO/1.INFORME_PROCESO/INFORME_FINAL_DE_REPROCESAMIENTO_SAMAN_3D-2007.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/3.SAMAN_3D/1.PROCESAMIENTO/1.INFORME_PROCESO/INFORME_FINAL_DE_REPROCESAMIENTO_SAMAN_3D-2007.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 47,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:47",
+        "rich_desc",
+        "meta:análisis,evaluación,informe",
+        "size:15MB",
+        "pdf",
+        "low_dens:1005"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/3.SAMAN_3D/4.AVO_INVERSION_INTEGRACION/01_INFORMES/INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/3.SAMAN_3D/4.AVO_INVERSION_INTEGRACION/01_INFORMES/INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 105,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:105",
+        "rich_desc",
+        "meta:análisis,estudio,evaluación",
+        "size:10MB",
+        "pdf",
+        "low_dens:487"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_carpintero_3D_2008.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/3. REPROCESAMIENTO SISMICO/INFORME_FINAL_carpintero_3D_2008.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/3. REPROCESAMIENTO SISMICO/INFORME_FINAL_carpintero_3D_2008.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 66,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:66",
+        "rich_desc",
+        "meta:análisis,informe",
+        "size:35MB",
+        "pdf",
+        "low_dens:772"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTEGRACION.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/INFORME_FINAL_INTEGRACION.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/INFORME_FINAL_INTEGRACION.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 115,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:115",
+        "rich_desc",
+        "meta:análisis,informe,interpretación",
+        "size:11MB",
+        "pdf",
+        "low_dens:444"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME INTEGRACION RESULTADOS-CARPINTERO.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/6. AVO E INVERSIÓN SÍSMICA/INVERSIÓN SÍSMICA - AVO/INFORME INTEGRACION RESULTADOS-CARPINTERO.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/6. AVO E INVERSIÓN SÍSMICA/INVERSIÓN SÍSMICA - AVO/INFORME INTEGRACION RESULTADOS-CARPINTERO.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 117,
+      "reasons": [
+        "high_value:resultado",
+        "dir:5",
+        "low:contrato",
+        "pages:117",
+        "rich_desc",
+        "meta:análisis,evaluación,informe",
+        "size:12MB",
+        "pdf",
+        "low_dens:436"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/FINALES/INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/FINALES/INFORME_FINAL_INTEGRACION_CARPINTERO 3D.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 114,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:114",
+        "rich_desc",
+        "meta:análisis,evaluación,informe",
+        "size:14MB",
+        "pdf",
+        "low_dens:448"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_FUERTE NORTE 3D-2007.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 1 - FUERTE NORTE 3D-2007/3. REPROCESAMIENTO SISMICO/INFORME_FINAL_FUERTE NORTE 3D-2007.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 1 - FUERTE NORTE 3D-2007/3. REPROCESAMIENTO SISMICO/INFORME_FINAL_FUERTE NORTE 3D-2007.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 60,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:60",
+        "rich_desc",
+        "meta:análisis,informe,interpretación",
+        "size:10MB",
+        "pdf",
+        "low_dens:851"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_DE_REPROCESAMIENTO_SAMAN_3D-2007.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/3. REPROCESAMIENTO SISMICO/INFORME_FINAL_DE_REPROCESAMIENTO_SAMAN_3D-2007.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/3. REPROCESAMIENTO SISMICO/INFORME_FINAL_DE_REPROCESAMIENTO_SAMAN_3D-2007.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 47,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:47",
+        "rich_desc",
+        "meta:análisis,estudio,evaluación",
+        "size:15MB",
+        "pdf",
+        "low_dens:1005"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME_FINAL_INTERPRETACION_CONTRATO_646-20223_SAMAN_3D_2007_21-12-2023.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 92,
+      "reasons": [
+        "high_value:informe_final,interpretacion,interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:92",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "size:14MB",
+        "pdf",
+        "low_dens:557"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 92,
+      "reasons": [
+        "high_value:informe_final,interpretacion,interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:92",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "size:14MB",
+        "pdf",
+        "low_dens:556"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME INTEGRACION RESULTADOS SAMAN.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/INVERSIÓN SÍSMICA - AVO/INFORME INTEGRACION RESULTADOS SAMAN.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/INVERSIÓN SÍSMICA - AVO/INFORME INTEGRACION RESULTADOS SAMAN.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 105,
+      "reasons": [
+        "high_value:resultado",
+        "dir:5",
+        "low:contrato",
+        "pages:105",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "size:11MB",
+        "pdf",
+        "low_dens:487"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "Informe final de interpretación sísmica en Samán3D_18Dic_23.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/Informe final de interpretación sísmica en Samán3D_18Dic_23.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/Informe final de interpretación sísmica en Samán3D_18Dic_23.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 93,
+      "reasons": [
+        "high_value:interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:93",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "size:10MB",
+        "pdf",
+        "low_dens:551"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "SAMAN 3D-2007_CTO 646-2023_OBS.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/SAMAN 3D-2007_CTO 646-2023_OBS.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/SAMAN 3D-2007_CTO 646-2023_OBS.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 83,
+      "reasons": [
+        "high_value:interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:83",
+        "rich_desc",
+        "meta:análisis,estudio,evaluación",
+        "size:10MB",
+        "pdf",
+        "low_dens:619"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "SAMAN 3D-2007_CTO 646-2023_LS.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/SAMAN 3D-2007_CTO 646-2023_LS.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/SAMAN 3D-2007_CTO 646-2023_LS.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 83,
+      "reasons": [
+        "high_value:interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:83",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "size:10MB",
+        "pdf",
+        "low_dens:616"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "SAMAN 3D-2007_CTO 646-2023.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/SAMAN 3D-2007_CTO 646-2023.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/SAMAN 3D-2007_CTO 646-2023.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 83,
+      "reasons": [
+        "high_value:interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:83",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "size:10MB",
+        "pdf",
+        "low_dens:618"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007_15-12-2023.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007_15-12-2023.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/5. INTERPRETACIÓN SÍSMICA/INFORME DE INTERPRETACIÓN_PREVIO/INFORME_FINAL_INTERPRETACION_SAMAN_3D_2007_15-12-2023.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 83,
+      "reasons": [
+        "high_value:informe_final,interpretacion,interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:83",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "size:14MB",
+        "pdf",
+        "low_dens:619"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/FINALES/INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/FINALES/INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 106,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:106",
+        "rich_desc",
+        "meta:análisis,estudio,evaluación",
+        "size:14MB",
+        "pdf",
+        "low_dens:482"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/PREVIOS/INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 3 - SAMAN 3D-2007/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/PREVIOS/INFORME_FINAL_INTEGRACION_SAMAN_3D.pdf.metadata.json",
+      "informational_value": 12,
+      "vision_score": 5,
+      "combined_score": 17,
+      "priority_tier": "critical",
+      "number_of_pages": 105,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:105",
+        "rich_desc",
+        "meta:análisis,estudio,evaluación",
+        "size:10MB",
+        "pdf",
+        "low_dens:487"
+      ]
+    },
+    {
+      "contract_id": "144_2014",
+      "domain": "generic",
+      "filename": "INFORME_FINAL ANH-PIEDRAS BLANCAS-1.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/07-PIEDRAS BLANCAS-1/A_INFORME FINAL/INFORME_FINAL ANH-PIEDRAS BLANCAS-1.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014/INF/10251998/CONTRATO_144_FINAL/07-PIEDRAS BLANCAS-1/A_INFORME FINAL/INFORME_FINAL ANH-PIEDRAS BLANCAS-1.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 47,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:47",
+        "meta:informe",
+        "size:207MB",
+        "pdf",
+        "low_dens:1095"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_DE INVERSION_CARPINTERO 3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/CARPINTERO_3D_2008_PROCESO/3.INTERPRETACION/01_INFORME/INFORME_DE INVERSION_CARPINTERO 3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/CARPINTERO_3D_2008_PROCESO/3.INTERPRETACION/01_INFORME/INFORME_DE INVERSION_CARPINTERO 3D.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 50,
+      "reasons": [
+        "high_value:interpretacion",
+        "dir:5",
+        "low:contrato",
+        "pages:50",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "pdf",
+        "low_dens:774"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "Informe Final de Interpretación en Fuerte Norte Dic 22_2023.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/3.INTERPRETACION/01_INFORME/Informe Final de Interpretación en Fuerte Norte Dic 22_2023.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/3.INTERPRETACION/01_INFORME/Informe Final de Interpretación en Fuerte Norte Dic 22_2023.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 44,
+      "reasons": [
+        "high_value:interpretacion,interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:44",
+        "rich_desc",
+        "meta:análisis,evaluación,informe",
+        "pdf",
+        "low_dens:1177"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL DE INTEGRACION_FUERTE _NORTE_3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/4.AVO_INVERSION_INTEGRACION/01_INFORMES/INFORME_FINAL DE INTEGRACION_FUERTE _NORTE_3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/4.AVO_INVERSION_INTEGRACION/01_INFORMES/INFORME_FINAL DE INTEGRACION_FUERTE _NORTE_3D.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 95,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:95",
+        "rich_desc",
+        "meta:análisis,evaluación,informe",
+        "pdf",
+        "low_dens:537"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL DE INVERSION_FUERTE _NORTE_3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/4.AVO_INVERSION_INTEGRACION/01_INFORMES/INFORME_FINAL DE INVERSION_FUERTE _NORTE_3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/4.AVO_INVERSION_INTEGRACION/01_INFORMES/INFORME_FINAL DE INVERSION_FUERTE _NORTE_3D.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 57,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:57",
+        "rich_desc",
+        "meta:análisis,estudio,evaluación",
+        "pdf",
+        "low_dens:793"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL DE AVO_FUERTE _NORTE_3D.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/4.AVO_INVERSION_INTEGRACION/01_INFORMES/INFORME_FINAL DE AVO_FUERTE _NORTE_3D.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/1-Informacion Sismica/1.FUERTE_NORTE_3D/4.AVO_INVERSION_INTEGRACION/01_INFORMES/INFORME_FINAL DE AVO_FUERTE _NORTE_3D.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 42,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:42",
+        "rich_desc",
+        "meta:análisis,evaluación,informe",
+        "pdf",
+        "low_dens:836"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "1.INFORME_FINAL INTERPRETACION CARPINTERO.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/5. INTERPRETACIÓN SÍSMICA/1.INFORME_FINAL INTERPRETACION CARPINTERO.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/5. INTERPRETACIÓN SÍSMICA/1.INFORME_FINAL INTERPRETACION CARPINTERO.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 59,
+      "reasons": [
+        "high_value:informe_final,interpretacion,interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:59",
+        "rich_desc",
+        "meta:análisis,informe,interpretacion",
+        "pdf",
+        "low_dens:866"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "Informe final interpretación.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/5. INTERPRETACIÓN SÍSMICA/Informe final interpretación.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/5. INTERPRETACIÓN SÍSMICA/Informe final interpretación.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 55,
+      "reasons": [
+        "high_value:interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:55",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "pdf",
+        "low_dens:929"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "SUBPROYECTO2_CARPINTERO.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/5. INTERPRETACIÓN SÍSMICA/SUBPROYECTO2_CARPINTERO.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 2 - CARPINTERO 3D-2008/5. INTERPRETACIÓN SÍSMICA/SUBPROYECTO2_CARPINTERO.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 52,
+      "reasons": [
+        "high_value:interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:52",
+        "rich_desc",
+        "meta:análisis,estudio,informe",
+        "pdf",
+        "low_dens:981"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "Informe Interpretación Fuerte Norte.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 1 - FUERTE NORTE 3D-2007/5. INTERPRETACIÓN SÍSMICA/Informe Interpretación Fuerte Norte.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 1 - FUERTE NORTE 3D-2007/5. INTERPRETACIÓN SÍSMICA/Informe Interpretación Fuerte Norte.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 44,
+      "reasons": [
+        "high_value:interpretación",
+        "dir:5",
+        "low:contrato",
+        "pages:44",
+        "rich_desc",
+        "meta:análisis,informe,interpretación",
+        "pdf",
+        "low_dens:1176"
+      ]
+    },
+    {
+      "contract_id": "646_2023",
+      "domain": "generic",
+      "filename": "INFORME_FINAL DE AVO.pdf",
+      "original_pdf_path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 1 - FUERTE NORTE 3D-2007/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/INFORME_FINAL DE AVO.pdf",
+      "metadata_path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS/INF/7-Productos/SUBPROYECTO 1 - FUERTE NORTE 3D-2007/6. AVO E INVERSIÓN SÍSMICA/01_INFORMES/INFORME_FINAL DE AVO.pdf.metadata.json",
+      "informational_value": 11,
+      "vision_score": 5,
+      "combined_score": 16,
+      "priority_tier": "critical",
+      "number_of_pages": 42,
+      "reasons": [
+        "high_value:informe_final",
+        "dir:5",
+        "low:contrato",
+        "pages:42",
+        "rich_desc",
+        "meta:análisis,informe,interpretación",
+        "pdf",
+        "low_dens:835"
+      ]
+    }
+  ]
+}

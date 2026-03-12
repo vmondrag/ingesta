@@ -1,0 +1,93 @@
+{
+  "source_report": "ingesta/logs/evaluacion_experta_CT_035_2008_060_2005_440_2020_535_2018_20260218.md",
+  "score_experto": {
+    "CT035": 84.75,
+    "CT060": 68.25,
+    "CT440": 85.2,
+    "CT535": 80.04
+  },
+  "citation_precision": {
+    "CT035": 100.0,
+    "CT060": 72.5,
+    "CT440": 98.5,
+    "CT535": 81.65
+  },
+  "hallucination_risk": {
+    "CT035": 32.5,
+    "CT060": 42.0,
+    "CT440": 30.25,
+    "CT535": 33.5
+  },
+  "scenarios": {
+    "gate1_piloto": {
+      "thresholds": {
+        "score_min": 80.0,
+        "citas_min": 85.0,
+        "riesgo_max": 35.0
+      },
+      "pass_count": 2,
+      "total_contracts": 4,
+      "contracts": {
+        "CT035": {
+          "score": 84.75,
+          "citas": 100.0,
+          "riesgo": 32.5,
+          "pass": true
+        },
+        "CT060": {
+          "score": 68.25,
+          "citas": 72.5,
+          "riesgo": 42.0,
+          "pass": false
+        },
+        "CT440": {
+          "score": 85.2,
+          "citas": 98.5,
+          "riesgo": 30.25,
+          "pass": true
+        },
+        "CT535": {
+          "score": 80.04,
+          "citas": 81.65,
+          "riesgo": 33.5,
+          "pass": false
+        }
+      }
+    },
+    "gate2_produccion": {
+      "thresholds": {
+        "score_min": 85.0,
+        "citas_min": 92.0,
+        "riesgo_max": 30.0
+      },
+      "pass_count": 0,
+      "total_contracts": 4,
+      "contracts": {
+        "CT035": {
+          "score": 84.75,
+          "citas": 100.0,
+          "riesgo": 32.5,
+          "pass": false
+        },
+        "CT060": {
+          "score": 68.25,
+          "citas": 72.5,
+          "riesgo": 42.0,
+          "pass": false
+        },
+        "CT440": {
+          "score": 85.2,
+          "citas": 98.5,
+          "riesgo": 30.25,
+          "pass": false
+        },
+        "CT535": {
+          "score": 80.04,
+          "citas": 81.65,
+          "riesgo": 33.5,
+          "pass": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "seismic_acquisition": {
+    "chunk_size": 700,
+    "chunk_overlap": 120
+  },
+  "onshore_geophysics": {
+    "chunk_size": 512,
+    "chunk_overlap": 80
+  },
+  "terrestrial_geophysics": {
+    "chunk_size": 550,
+    "chunk_overlap": 90
+  },
+  "offshore_bathymetry": {
+    "chunk_size": 600,
+    "chunk_overlap": 100
+  },
+  "well_drilling": {
+    "chunk_size": 512,
+    "chunk_overlap": 80
+  },
+  "geological_mapping": {
+    "chunk_size": 600,
+    "chunk_overlap": 100
+  },
+  "geochemistry": {
+    "chunk_size": 512,
+    "chunk_overlap": 80
+  },
+  "generic": {
+    "chunk_size": 512,
+    "chunk_overlap": 80
+  },
+  "contractual": {
+    "chunk_size": 600,
+    "chunk_overlap": 100
+  }
+}

@@ -1,0 +1,18 @@
+# Datos grandes - no versionar
+staging/
+analysis_vllm/
+milvus/
+logs/*.log
+logs/*.csv
+
+# Archivos de entorno
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db

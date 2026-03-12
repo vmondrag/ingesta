@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-02-25T01:42:28+00:00",
+  "list_file": "/home/user/ingesta/LISTA_INGESTA_SRV_RAG.md",
+  "duplicates_skipped": 0,
+  "contracts": [
+    {
+      "path": "/srv/rag/F-DATA/Contratos VT/023_2009_CV_INVEMAR",
+      "contract_name": "023_2009_CV_INVEMAR",
+      "contract_id": "023_2009",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 3,
+        "metadata_json": 3,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/srv/rag/F-DATA/Contratos VT/BLOQUE_MORICHE",
+      "contract_name": "BLOQUE_MORICHE",
+      "contract_id": "BLOQUE_MORICHE",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 5,
+        "metadata_json": 5,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/srv/rag/F-DATA/Contratos VT/BLOQUE_PUT_6",
+      "contract_name": "BLOQUE_PUT_6",
+      "contract_id": "BLOQUE_PUT_6",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 18,
+        "metadata_json": 18,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014",
+      "contract_name": "ORGANIZADO_144_2014_CT_ANH_COSLIMH2014",
+      "contract_id": "144_2014",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 165052,
+        "metadata_json": 165052,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_225_2015_CT_ANH_GEOPROCESADOS",
+      "contract_name": "ORGANIZADO_225_2015_CT_ANH_GEOPROCESADOS",
+      "contract_id": "225_2015",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 421,
+        "metadata_json": 421,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/srv/rag/F-DATA/Contratos VT/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS",
+      "contract_name": "ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS",
+      "contract_id": "646_2023",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 2447,
+        "metadata_json": 2447,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/srv/rag/F-DATA/Contratos VT/SOL-3227",
+      "contract_name": "SOL-3227",
+      "contract_id": "SOL_3227",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 1,
+      "counts": {
+        "content_md": 56,
+        "metadata_json": 56,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    }
+  ],
+  "summary": {
+    "contracts_total": 7,
+    "contracts_existing": 7,
+    "domain_distribution": {
+      "generic": 7
+    },
+    "tier_distribution": {
+      "1": 7
+    },
+    "totals": {
+      "content_md": 168002,
+      "metadata_json": 168002,
+      "gis_files": 0,
+      "well_log_md": 0,
+      "plain_md": 0
+    }
+  }
+}

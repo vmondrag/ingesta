@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-02-20T22:54:49+00:00",
+  "list_file": "/home/user/ingesta/LISTA_INGESTA_DIRECTORIOS.md",
+  "config": {
+    "top_n": 20,
+    "min_value_score": 4,
+    "vision_threshold": 5
+  },
+  "summary": {
+    "total_contracts": 18,
+    "total_pdfs_scanned": 0,
+    "critical_pdfs": 0,
+    "high_pdfs": 0,
+    "vision_candidates": 0
+  },
+  "contracts": [
+    {
+      "contract_id": "463_2021",
+      "contract_name": "ORGANIZADO_463_2021_CT_ANH_UPTC",
+      "domain": "geological_mapping",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_name": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "domain": "generic",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "314_2015",
+      "contract_name": "ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "domain": "generic",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "074_2005",
+      "contract_name": "ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "domain": "onshore_geophysics",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "169_2012",
+      "contract_name": "ORGANIZADO_169_2012_CT_ANH_COGS",
+      "domain": "geological_mapping",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "GIS",
+      "contract_name": "GIS",
+      "domain": "generic",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "CBM",
+      "contract_name": "CBM",
+      "domain": "well_drilling",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "315_2012",
+      "contract_name": "ORGANIZADO_315_2012_CT_ANH_SUNGEMINI",
+      "domain": "generic",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "2062057_2006",
+      "contract_name": "ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "domain": "generic",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "014_2010",
+      "contract_name": "ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "domain": "generic",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "2072122_2007",
+      "contract_name": "ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "domain": "seismic_acquisition",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "431_2020",
+      "contract_name": "ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "domain": "geological_mapping",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "097_2005",
+      "contract_name": "ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "domain": "geological_mapping",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "2101705_2010",
+      "contract_name": "ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "domain": "generic",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "MULTICLIENTE",
+      "contract_name": "MULTICLIENTE_ABANICO_MAGDALENA",
+      "domain": "seismic_acquisition",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "058_2013",
+      "contract_name": "ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "domain": "generic",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "203_2012",
+      "contract_name": "ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "domain": "geological_mapping",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    },
+    {
+      "contract_id": "236_2021",
+      "contract_name": "ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "domain": "generic",
+      "total_pdfs": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "vision_required": 0,
+      "top_docs": []
+    }
+  ],
+  "global_top_documents": []
+}

@@ -1,0 +1,268 @@
+{
+  "generated_at": "2026-03-09T15:47:39+00:00",
+  "list_file": "/home/user/ingesta/LISTA_INGESTA_RUN3.md",
+  "duplicates_skipped": 0,
+  "contracts": [
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "contract_name": "ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "contract_id": "058_2013",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:ECOPETROL",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "contract_name": "ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "contract_id": "203_2012",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UTEXPLORASUR",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 3486,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "contract_name": "ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "contract_id": "2072122_2007",
+      "exists": true,
+      "domain": "seismic_acquisition",
+      "domain_reason": "keyword:G2SEISMIC",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 1461,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "contract_name": "ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "contract_id": "2101705_2010",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:FONADE",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "contract_name": "ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "contract_id": "236_2021",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:SGC",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 38,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "contract_name": "ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "contract_id": "431_2020",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UCALDAS",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 403,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "contract_name": "ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "contract_id": "014_2010",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:EAFIT",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "contract_name": "ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "contract_id": "314_2015",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:UTINTERV",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/CBM",
+      "contract_name": "CBM",
+      "contract_id": "CBM",
+      "exists": true,
+      "domain": "well_drilling",
+      "domain_reason": "keyword:CBM",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_169_2012_CT_ANH_COGS",
+      "contract_name": "ORGANIZADO_169_2012_CT_ANH_COGS",
+      "contract_id": "169_2012",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:COGS",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 6,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "contract_name": "ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "contract_id": "097_2005",
+      "exists": true,
+      "domain": "geological_mapping",
+      "domain_reason": "keyword:UTKPITALGEO",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_315_2012_CT_ANH_SUNGEMINI",
+      "contract_name": "ORGANIZADO_315_2012_CT_ANH_SUNGEMINI",
+      "contract_id": "315_2012",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "fallback:generic",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "contract_name": "ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "contract_id": "2062057_2006",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:FONADE",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "contract_name": "ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "contract_id": "074_2005",
+      "exists": true,
+      "domain": "onshore_geophysics",
+      "domain_reason": "keyword:CARSON",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    },
+    {
+      "path": "/mnt/RepositorioGG/Contratos VT/ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_name": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_id": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "exists": true,
+      "domain": "generic",
+      "domain_reason": "keyword:ASSET_DB",
+      "tier": 2,
+      "counts": {
+        "content_md": 0,
+        "metadata_json": 0,
+        "gis_files": 0,
+        "well_log_md": 0,
+        "plain_md": 0
+      }
+    }
+  ],
+  "summary": {
+    "contracts_total": 15,
+    "contracts_existing": 15,
+    "domain_distribution": {
+      "generic": 8,
+      "geological_mapping": 4,
+      "seismic_acquisition": 1,
+      "well_drilling": 1,
+      "onshore_geophysics": 1
+    },
+    "tier_distribution": {
+      "2": 15
+    },
+    "totals": {
+      "content_md": 0,
+      "metadata_json": 0,
+      "gis_files": 5394,
+      "well_log_md": 0,
+      "plain_md": 0
+    }
+  }
+}
