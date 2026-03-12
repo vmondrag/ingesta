@@ -1,0 +1,2073 @@
+{
+  "generated_at": "2026-03-12T19:41:55.484853+00:00",
+  "stats": {
+    "total_contracts": 17,
+    "standard": 16,
+    "partial": 1,
+    "flat": 0,
+    "total_adm_docs": 1946,
+    "total_inf_docs": 94336,
+    "total_tr_docs": 34
+  },
+  "contracts": [
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_463_2021_CT_ANH_UPTC",
+      "folder_name": "ORGANIZADO_463_2021_CT_ANH_UPTC",
+      "contract_id": "463_2021",
+      "year": "2021",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "UPTC",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": false,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Sondeo de Mercado",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 14,
+            "pdf_count": 0
+          },
+          {
+            "name": "10-Tabla Economica del Proyecto",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "11-Personal Minimo",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 259,
+            "pdf_count": 0
+          },
+          {
+            "name": "12-Planilla Remision de Documentos",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 11,
+            "pdf_count": 0
+          },
+          {
+            "name": "13-Propuesta UDEC",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 5,
+            "pdf_count": 0
+          },
+          {
+            "name": "14-Propuesta UPTC",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 23,
+            "pdf_count": 0
+          },
+          {
+            "name": "15-Propuesta UPTC Ajustada",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "16-Propuesta UCALDAS",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "17-Secop",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 21,
+            "pdf_count": 0
+          },
+          {
+            "name": "18-Formato de Inclusion en el PAA",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "19-Viabilidad Juridica",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Matriz de Riesgos",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "20-Resolucion de Adjudicacion",
+            "phase": "suscripcion",
+            "bonus": 2,
+            "match_type": "pattern:adjudicacion",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "21-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "22-Documentos del Contrato",
+            "phase": "suscripcion",
+            "bonus": 2,
+            "match_type": "pattern:contrato",
+            "content_md_count": 15,
+            "pdf_count": 0
+          },
+          {
+            "name": "23-Acta de Inicio",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "24-Designacion de Supervisor",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "stripped",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "25-Designacion de Coordinador",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "26-Informes de Supervision",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:informe.*supervision",
+            "content_md_count": 25,
+            "pdf_count": 0
+          },
+          {
+            "name": "27-Facturacion",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 16,
+            "pdf_count": 0
+          },
+          {
+            "name": "28-Otrosi",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:otrosi",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "29-Comunicaciones",
+            "phase": "ejecucion",
+            "bonus": -1,
+            "match_type": "stripped",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Inexistencia de Personal",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "30-Actas de Supervision",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 5,
+            "pdf_count": 0
+          },
+          {
+            "name": "31-Acta de Recibo a Satisfaccion",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 5,
+            "pdf_count": 0
+          },
+          {
+            "name": "32-Acta de Terminacion",
+            "phase": "cierre",
+            "bonus": 2,
+            "match_type": "pattern:terminacion",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "33-Constancia de Cierre",
+            "phase": "cierre",
+            "bonus": 2,
+            "match_type": "pattern:cierre",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "34-Acta de Liquidacion",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "stripped",
+            "content_md_count": 20,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Estudios Previos",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:estudio.*previo",
+            "content_md_count": 9,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Eset Radicado",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:eset",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Cdp",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 5,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Comite de Contratacion",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Rp",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Solicitud Modificacion Linea",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 14,
+          "suscripcion": 18,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 411,
+          "cierre": 26
+        },
+        "total_content_md": 470,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 317,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 0,
+        "pdf_count": 0
+      },
+      "total_content_md": 787
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "folder_name": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "contract_id": "ORGANIZADO_BASE_DE_DATOS_ASSET_DB_2013",
+      "year": "",
+      "contract_type": "",
+      "contract_type_ontology": "Unknown",
+      "authority": "",
+      "operator": "",
+      "structure_type": "partial",
+      "has_adm": false,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [],
+        "phase_counts": {
+          "pre_contractual": 0,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 0,
+          "ejecucion": 0,
+          "cierre": 0
+        },
+        "total_content_md": 0,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 3,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 1,
+        "pdf_count": 0
+      },
+      "total_content_md": 4
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "folder_name": "ORGANIZADO_314_2015_CT_ANH_UTINTERV",
+      "contract_id": "314_2015",
+      "year": "2015",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "UTINTERV",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Pliego de Condiciones",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:pliego",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "10-Acta de Terminacion",
+            "phase": "cierre",
+            "bonus": 2,
+            "match_type": "pattern:terminacion",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "11-Acta de Liquidación",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Ofertas ANH-LP-01-2018",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 27,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 28,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Delegación Supervisión",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 10,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Informes de Supervisión",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Otrosi",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:otrosi",
+            "content_md_count": 8,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Jurídico",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Facturas",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 7,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Soportes 314_OCI",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 36,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Balances",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 4,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 1,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 28,
+          "ejecucion": 102,
+          "cierre": 2
+        },
+        "total_content_md": 133,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 83,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 1,
+        "pdf_count": 0
+      },
+      "total_content_md": 217
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "folder_name": "ORGANIZADO_074_2005_CT_ANH_CARSON",
+      "contract_id": "074_2005",
+      "year": "2005",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "CARSON",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Estudio de Conveniencia y Oportunidad",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:estudio.*conveniencia",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Especificaciones Tecnicas",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 1,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 1,
+          "cierre": 0
+        },
+        "total_content_md": 3,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 133,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 1,
+        "pdf_count": 0
+      },
+      "total_content_md": 137
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_169_2012_CT_ANH_COGS",
+      "folder_name": "ORGANIZADO_169_2012_CT_ANH_COGS",
+      "contract_id": "169_2012",
+      "year": "2012",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "COGS",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Otrosi",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:otrosi",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Declaracion de Incumplimiento",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Recurso de Reposicion",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Acta de Liquidacion",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 0,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 5,
+          "cierre": 1
+        },
+        "total_content_md": 7,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 1248,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 2,
+        "pdf_count": 0
+      },
+      "total_content_md": 1257
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "folder_name": "ORGANIZADO_2062057_2006_CTD_FONADE_C&CO_195080_2005_CGIP_ANH_FONADE",
+      "contract_id": "2062057_2006",
+      "year": "2006",
+      "contract_type": "CTD",
+      "contract_type_ontology": "DelegationContract",
+      "authority": "FONADE",
+      "operator": "C&CO_195080_2005_CGIP_ANH_FONADE",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Otrosi",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:otrosi",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 0,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 1,
+          "cierre": 0
+        },
+        "total_content_md": 2,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 602,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 2,
+        "pdf_count": 0
+      },
+      "total_content_md": 606
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "folder_name": "ORGANIZADO_2072122_2007_CTD_FONADE_G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "contract_id": "2072122_2007",
+      "year": "2007",
+      "contract_type": "CTD",
+      "contract_type_ontology": "DelegationContract",
+      "authority": "FONADE",
+      "operator": "G2SEISMIC_196040_2006_CGIP_ANH_FONADE",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "exact",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Otrosi",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:otrosi",
+            "content_md_count": 12,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Balances",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Comunicaciones",
+            "phase": "ejecucion",
+            "bonus": -1,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Paz y Salvo",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 0,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 4,
+          "ejecucion": 16,
+          "cierre": 1
+        },
+        "total_content_md": 21,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 7802,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 6,
+        "pdf_count": 0
+      },
+      "total_content_md": 7829
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "folder_name": "ORGANIZADO_431_2020_CTI_ANH_UCALDAS",
+      "contract_id": "431_2020",
+      "year": "2020",
+      "contract_type": "CTI",
+      "contract_type_ontology": "TechnicalEvaluationContract",
+      "authority": "ANH",
+      "operator": "UCALDAS",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Sondeo de Mercado",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "10-Delegacion de Supervision",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "11-Acta de Inicio",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "12-Informes de Supervision",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:informe.*supervision",
+            "content_md_count": 54,
+            "pdf_count": 0
+          },
+          {
+            "name": "13-Otrosi",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:otrosi",
+            "content_md_count": 13,
+            "pdf_count": 0
+          },
+          {
+            "name": "14-Actas",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 21,
+            "pdf_count": 0
+          },
+          {
+            "name": "15-Aprobacion de Facturas",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 38,
+            "pdf_count": 0
+          },
+          {
+            "name": "16-Autorizacones de Pago",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 75,
+            "pdf_count": 0
+          },
+          {
+            "name": "17-Comunicaciones",
+            "phase": "ejecucion",
+            "bonus": -1,
+            "match_type": "stripped",
+            "content_md_count": 39,
+            "pdf_count": 0
+          },
+          {
+            "name": "18-Acta de Terminacion",
+            "phase": "cierre",
+            "bonus": 2,
+            "match_type": "pattern:terminacion",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "19-Liquidacion",
+            "phase": "cierre",
+            "bonus": 2,
+            "match_type": "pattern:liquidacion",
+            "content_md_count": 23,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Propuesta Tecnico Economica",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "20-Acta de Liquidacion",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Cdp",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Rp",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Eset",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Documentos UDEC",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 16,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Poliza",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Viabilidad Juridica",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 2,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 3,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 2,
+          "ejecucion": 270,
+          "cierre": 28
+        },
+        "total_content_md": 303,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 324,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 1,
+        "pdf_count": 0
+      },
+      "total_content_md": 628
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "folder_name": "ORGANIZADO_2101705_2010_CTD_FONADE_TMG_200834_2008_CVI_ANH_FONADE",
+      "contract_id": "2101705_2010",
+      "year": "2010",
+      "contract_type": "CTD",
+      "contract_type_ontology": "DelegationContract",
+      "authority": "FONADE",
+      "operator": "TMG_200834_2008_CVI_ANH_FONADE",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Especificaciones Tecnicas",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Pliego de Condiciones Definitivo",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:pliego",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Otrosi",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:otrosi",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Balances",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 5,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Paz y Salvo",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 1,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 7,
+          "cierre": 1
+        },
+        "total_content_md": 10,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 2232,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 2,
+        "pdf_count": 0
+      },
+      "total_content_md": 2244
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "folder_name": "ORGANIZADO_058_2013_CVM_ANH_ECOPETROL",
+      "contract_id": "058_2013",
+      "year": "2013",
+      "contract_type": "CVM",
+      "contract_type_ontology": "FrameworkAgreement",
+      "authority": "ANH",
+      "operator": "ECOPETROL",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": false,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Viabilidad Juridica",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 6,
+            "pdf_count": 0
+          },
+          {
+            "name": "10-Actas de Entrega de Informacion",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 8,
+            "pdf_count": 0
+          },
+          {
+            "name": "11-Solicitud Aplicacion Vigencias",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Eset",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 5,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Designacion Supervisor",
+            "phase": "suscripcion",
+            "bonus": 2,
+            "match_type": "pattern:designacion.*supervisor",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Informes de Supervision",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:informe.*supervision",
+            "content_md_count": 10,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Solicitud Devolucion Documentos",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Devolucion Documentos",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Compromisos Convenios",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Comunicaciones",
+            "phase": "ejecucion",
+            "bonus": -1,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 7,
+          "suscripcion": 2,
+          "suscripcion_ejecucion": 5,
+          "ejecucion": 23,
+          "cierre": 0
+        },
+        "total_content_md": 37,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 21893,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 0,
+        "pdf_count": 0
+      },
+      "total_content_md": 21930
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "folder_name": "ORGANIZADO_236_2021_CVID_ANH_SGC_428_2020_CVM_ANH_SGC",
+      "contract_id": "236_2021",
+      "year": "2021",
+      "contract_type": "CVID",
+      "contract_type_ontology": "InteradminAgreement",
+      "authority": "ANH",
+      "operator": "SGC_428_2020_CVM_ANH_SGC",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": false,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Estudios Previos",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:estudio.*previo",
+            "content_md_count": 9,
+            "pdf_count": 0
+          },
+          {
+            "name": "10-Designacion de Supervisor",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "stripped",
+            "content_md_count": 8,
+            "pdf_count": 0
+          },
+          {
+            "name": "11-Acta de Inicio",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "12-Otrosi",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:otrosi",
+            "content_md_count": 38,
+            "pdf_count": 0
+          },
+          {
+            "name": "13-Informe Financiero",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "14-Actas",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 6,
+            "pdf_count": 0
+          },
+          {
+            "name": "15-Autorizaciones de pago",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "16-Comunicaciones",
+            "phase": "ejecucion",
+            "bonus": -1,
+            "match_type": "stripped",
+            "content_md_count": 8,
+            "pdf_count": 0
+          },
+          {
+            "name": "17-Informes de Supervision",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:informe.*supervision",
+            "content_md_count": 26,
+            "pdf_count": 0
+          },
+          {
+            "name": "18-Pagos",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 31,
+            "pdf_count": 0
+          },
+          {
+            "name": "19-Cobros SGC",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 11,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Inexistencia de Personal",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "20-Terminacion",
+            "phase": "cierre",
+            "bonus": 2,
+            "match_type": "pattern:terminacion",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "21-Acta de Recibo a Satisfaccion",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "22-Liquidacion",
+            "phase": "cierre",
+            "bonus": 2,
+            "match_type": "pattern:liquidacion",
+            "content_md_count": 156,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Matriz de Riesgos",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Rp",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Eset",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Propuesta Tecnico Economica",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 18,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Viabilidad Juridica",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Resolucion",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 13,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 157,
+          "cierre": 160
+        },
+        "total_content_md": 331,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 792,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 0,
+        "pdf_count": 0
+      },
+      "total_content_md": 1123
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_144_2014_CT_ANH_COSLIMH2014",
+      "folder_name": "ORGANIZADO_144_2014_CT_ANH_COSLIMH2014",
+      "contract_id": "144_2014",
+      "year": "2014",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "COSLIMH2014",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": ".logs",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 0,
+            "pdf_count": 0
+          },
+          {
+            "name": ".state",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 0,
+            "pdf_count": 0
+          },
+          {
+            "name": "1-Especificaciones Tecnicas",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "10-Entregas Parciales de Corazones a Litoteca",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "11-solicitud Contraloría",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 29,
+            "pdf_count": 0
+          },
+          {
+            "name": "12-Proceso Sancionatorio",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "13-Acta de Liquidacion",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Pliegos Definitivos",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:pliego",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Propuesta",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Cronograma",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 21,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Otrosi",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:otrosi",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Balances",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 12,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Certificados de Pozos",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Informe de Verificacion de Contrato",
+            "phase": "suscripcion",
+            "bonus": 2,
+            "match_type": "pattern:contrato",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 1,
+          "suscripcion": 1,
+          "suscripcion_ejecucion": 21,
+          "ejecucion": 50,
+          "cierre": 1
+        },
+        "total_content_md": 74,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 39459,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 5,
+        "pdf_count": 0
+      },
+      "total_content_md": 39538
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS",
+      "folder_name": "ORGANIZADO_646_2023_CT_ANH_UTINFORSEIS",
+      "contract_id": "646_2023",
+      "year": "2023",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "UTINFORSEIS",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Estudios Previos",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:estudio.*previo",
+            "content_md_count": 6,
+            "pdf_count": 0
+          },
+          {
+            "name": "10-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "11-Designacion de Supervisor",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "stripped",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "12-Acta de Inicio",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "13-Comunicaciones",
+            "phase": "ejecucion",
+            "bonus": -1,
+            "match_type": "stripped",
+            "content_md_count": 20,
+            "pdf_count": 0
+          },
+          {
+            "name": "14-Actas de Reuniones",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 26,
+            "pdf_count": 0
+          },
+          {
+            "name": "15-Autorizaciones de Pago",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 113,
+            "pdf_count": 0
+          },
+          {
+            "name": "16-Certificados Trabajador con Discapacidad",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 6,
+            "pdf_count": 0
+          },
+          {
+            "name": "18-Informes de Supervision",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:informe.*supervision",
+            "content_md_count": 22,
+            "pdf_count": 0
+          },
+          {
+            "name": "19-Reuniones de Avance",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 46,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Documentos Proceso de Licitacion ANH 05 LP 2023",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 9,
+            "pdf_count": 0
+          },
+          {
+            "name": "20-Licencias de Software",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 13,
+            "pdf_count": 0
+          },
+          {
+            "name": "21-Personal Minimo",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 171,
+            "pdf_count": 0
+          },
+          {
+            "name": "22-Plan Detallado de Trabajo y Cronogramas",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 18,
+            "pdf_count": 0
+          },
+          {
+            "name": "23-Acta de Terminacion",
+            "phase": "cierre",
+            "bonus": 2,
+            "match_type": "pattern:terminacion",
+            "content_md_count": 5,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Pliego de Condiciones",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:pliego",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Matriz de Riesgos",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Cdp",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Rp",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Polizas",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 19,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Viabilidad Juridica",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Resolucion",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 10,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 3,
+          "ejecucion": 474,
+          "cierre": 5
+        },
+        "total_content_md": 492,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 1952,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 3,
+        "pdf_count": 0
+      },
+      "total_content_md": 2447
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_225_2015_CT_ANH_GEOPROCESADOS",
+      "folder_name": "ORGANIZADO_225_2015_CT_ANH_GEOPROCESADOS",
+      "contract_id": "225_2015",
+      "year": "2015",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "GEOPROCESADOS",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Pliego Condiciones",
+            "phase": "pre_contractual",
+            "bonus": 2,
+            "match_type": "pattern:pliego",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "10-Acta Liquidación",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Propuesta",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "stripped",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Designacion de Supervisor",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "stripped",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Acta de Inicio",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Informes de Supervision",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "pattern:informe.*supervision",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Actas de Estado",
+            "phase": "ejecucion",
+            "bonus": 0,
+            "match_type": "default",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Balances",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Acta de Terminacion",
+            "phase": "cierre",
+            "bonus": 2,
+            "match_type": "pattern:terminacion",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 1,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 2,
+          "ejecucion": 11,
+          "cierre": 1
+        },
+        "total_content_md": 15,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 401,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 5,
+        "pdf_count": 0
+      },
+      "total_content_md": 421
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "folder_name": "ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "contract_id": "097_2005",
+      "year": "2005",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "UTKPITALGEO",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Balances",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Comunicaciones",
+            "phase": "ejecucion",
+            "bonus": -1,
+            "match_type": "exact",
+            "content_md_count": 20,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Paz y Salvo",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "exact",
+            "content_md_count": 7,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 0,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 24,
+          "cierre": 7
+        },
+        "total_content_md": 32,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 216,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 1,
+        "pdf_count": 0
+      },
+      "total_content_md": 249
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "folder_name": "ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "contract_id": "203_2012",
+      "year": "2012",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "UTEXPLORASUR",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 0,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 0,
+          "cierre": 0
+        },
+        "total_content_md": 1,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 16503,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 3,
+        "pdf_count": 0
+      },
+      "total_content_md": 16507
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "folder_name": "ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "contract_id": "014_2010",
+      "year": "2010",
+      "contract_type": "CVI",
+      "contract_type_ontology": "ResearchAgreement",
+      "authority": "ANH",
+      "operator": "EAFIT",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Estudio de Mercado",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Viabilidad Juridica",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Eset",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "exact",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Designacion de Supervisor",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Informe de Supervision",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Balances",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Paz y Salvo",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "exact",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Acta de Liquidacion",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 6,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 2,
+          "ejecucion": 4,
+          "cierre": 3
+        },
+        "total_content_md": 15,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 376,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 1,
+        "pdf_count": 0
+      },
+      "total_content_md": 392
+    }
+  ]
+}
