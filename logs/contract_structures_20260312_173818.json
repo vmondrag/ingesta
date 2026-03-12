@@ -1,0 +1,234 @@
+{
+  "generated_at": "2026-03-12T17:38:18.760704+00:00",
+  "stats": {
+    "total_contracts": 3,
+    "standard": 3,
+    "partial": 0,
+    "flat": 0,
+    "total_adm_docs": 48,
+    "total_inf_docs": 17095,
+    "total_tr_docs": 5
+  },
+  "contracts": [
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/F-DATA-UNIFICADO/RepositorioGG/Contratos VT/ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "folder_name": "ORGANIZADO_097_2005_CT_ANH_UTKPITALGEO",
+      "contract_id": "097_2005",
+      "year": "2005",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "UTKPITALGEO",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Balances",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 4,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Comunicaciones",
+            "phase": "ejecucion",
+            "bonus": -1,
+            "match_type": "exact",
+            "content_md_count": 20,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Paz y Salvo",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "exact",
+            "content_md_count": 7,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 0,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 24,
+          "cierre": 7
+        },
+        "total_content_md": 32,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 216,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 1,
+        "pdf_count": 0
+      },
+      "total_content_md": 249
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/F-DATA-UNIFICADO/RepositorioGG/Contratos VT/ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "folder_name": "ORGANIZADO_203_2012_CT_ANH_UTEXPLORASUR",
+      "contract_id": "203_2012",
+      "year": "2012",
+      "contract_type": "CT",
+      "contract_type_ontology": "EPContract",
+      "authority": "ANH",
+      "operator": "UTEXPLORASUR",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 0,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 1,
+          "ejecucion": 0,
+          "cierre": 0
+        },
+        "total_content_md": 1,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 16503,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 3,
+        "pdf_count": 0
+      },
+      "total_content_md": 16507
+    },
+    {
+      "contract_path": "/mnt/FDATA/F-DATA-PDF/F-DATA-UNIFICADO/RepositorioGG/Contratos VT/ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "folder_name": "ORGANIZADO_014_2010_CVI_ANH_EAFIT",
+      "contract_id": "014_2010",
+      "year": "2010",
+      "contract_type": "CVI",
+      "contract_type_ontology": "ResearchAgreement",
+      "authority": "ANH",
+      "operator": "EAFIT",
+      "structure_type": "standard",
+      "has_adm": true,
+      "has_inf": true,
+      "has_tr": true,
+      "adm": {
+        "subfolders": [
+          {
+            "name": "1-Estudio de Mercado",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "stripped",
+            "content_md_count": 3,
+            "pdf_count": 0
+          },
+          {
+            "name": "2-Viabilidad Juridica",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "3-Eset",
+            "phase": "pre_contractual",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "4-Contrato",
+            "phase": "suscripcion_ejecucion",
+            "bonus": 5,
+            "match_type": "exact",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "5-Designacion de Supervisor",
+            "phase": "ejecucion",
+            "bonus": 2,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "6-Informe de Supervision",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          },
+          {
+            "name": "7-Balances",
+            "phase": "ejecucion",
+            "bonus": 3,
+            "match_type": "exact",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "8-Paz y Salvo",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "exact",
+            "content_md_count": 2,
+            "pdf_count": 0
+          },
+          {
+            "name": "9-Acta de Liquidacion",
+            "phase": "cierre",
+            "bonus": 4,
+            "match_type": "exact",
+            "content_md_count": 1,
+            "pdf_count": 0
+          }
+        ],
+        "phase_counts": {
+          "pre_contractual": 6,
+          "suscripcion": 0,
+          "suscripcion_ejecucion": 2,
+          "ejecucion": 4,
+          "cierre": 3
+        },
+        "total_content_md": 15,
+        "total_pdfs": 0
+      },
+      "inf": {
+        "content_md_count": 376,
+        "pdf_count": 0
+      },
+      "tr": {
+        "content_md_count": 1,
+        "pdf_count": 0
+      },
+      "total_content_md": 392
+    }
+  ]
+}

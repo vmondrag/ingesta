@@ -9,7 +9,8 @@
   ],
   "contract_support_keywords": [
     "acta_inicio", "acta_cierre", "informe_cumplimiento",
-    "informe_ejecucion", "balance", "seguimiento"
+    "informe_ejecucion", "balance", "seguimiento",
+    "informe_supervision", "designacion_supervisor"
   ],
   "contract_low_keywords": [
     "factura", "recibo", "formato_vacio", "caratula",
@@ -17,11 +18,55 @@
   ],
   "adm_subdirectory_map": {
     "1-estudio de conveniencia": {"phase": "pre_contractual", "bonus": 3},
+    "estudio de conveniencia":   {"phase": "pre_contractual", "bonus": 3},
+    "estudio de mercado":        {"phase": "pre_contractual", "bonus": 3},
     "2-eset":                    {"phase": "pre_contractual", "bonus": 3},
+    "3-eset":                    {"phase": "pre_contractual", "bonus": 3},
+    "eset":                      {"phase": "pre_contractual", "bonus": 3},
     "3-viabilidad juridica":     {"phase": "pre_contractual", "bonus": 3},
+    "2-viabilidad juridica":     {"phase": "pre_contractual", "bonus": 3},
+    "viabilidad juridica":       {"phase": "pre_contractual", "bonus": 3},
     "4-contrato":                {"phase": "suscripcion_ejecucion", "bonus": 5},
+    "1-contrato":                {"phase": "suscripcion_ejecucion", "bonus": 5},
+    "contrato":                  {"phase": "suscripcion_ejecucion", "bonus": 5},
     "5-balance":                 {"phase": "ejecucion", "bonus": 3},
-    "6-paz y salvo":             {"phase": "cierre", "bonus": 4}
+    "2-balances":                {"phase": "ejecucion", "bonus": 3},
+    "7-balances":                {"phase": "ejecucion", "bonus": 3},
+    "balances":                  {"phase": "ejecucion", "bonus": 3},
+    "balance":                   {"phase": "ejecucion", "bonus": 3},
+    "6-paz y salvo":             {"phase": "cierre", "bonus": 4},
+    "4-paz y salvo":             {"phase": "cierre", "bonus": 4},
+    "8-paz y salvo":             {"phase": "cierre", "bonus": 4},
+    "paz y salvo":               {"phase": "cierre", "bonus": 4},
+    "9-acta de liquidacion":     {"phase": "cierre", "bonus": 4},
+    "acta de liquidacion":       {"phase": "cierre", "bonus": 4},
+    "5-designacion de supervisor": {"phase": "ejecucion", "bonus": 2},
+    "designacion de supervisor": {"phase": "ejecucion", "bonus": 2},
+    "6-informe de supervision":  {"phase": "ejecucion", "bonus": 3},
+    "informe de supervision":    {"phase": "ejecucion", "bonus": 3},
+    "3-comunicaciones":          {"phase": "ejecucion", "bonus": -1},
+    "comunicaciones":            {"phase": "ejecucion", "bonus": -1},
+    "correspondencia":           {"phase": "ejecucion", "bonus": -1}
+  },
+  "lifecycle_patterns": {
+    "pre_contractual": [
+      "estudio.*conveniencia", "estudio.*mercado", "estudio.*previo",
+      "viabilidad", "eset", "evaluacion.*tecnica",
+      "terminos.*referencia", "pliego"
+    ],
+    "suscripcion": [
+      "contrato", "minuta", "adjudicacion",
+      "designacion.*supervisor"
+    ],
+    "ejecucion": [
+      "balance", "informe.*cumplimiento", "informe.*supervision",
+      "seguimiento", "comunicacion", "correspondencia",
+      "otrosi", "adicion", "cesion", "prorroga"
+    ],
+    "cierre": [
+      "paz.*salvo", "liquidacion", "terminacion",
+      "acta.*final", "cierre"
+    ]
   },
   "filename_to_ontology_class": {
     "minuta|contrato_principal":           "Contract",
@@ -36,17 +81,22 @@
     "paz.*salvo":                          "ContractDocument",
     "certificado.*cumplimiento":           "ContractDocument",
     "terminos.*referencia|tdr|pliego":     "AnnexDocument",
-    "estudio.*conveniencia|estudio.*previo": "ContractDocument",
+    "estudio.*conveniencia|estudio.*previo|estudio.*mercado": "ContractDocument",
     "viabilidad|concepto.*juridico":       "LegalInstrument",
     "evaluacion.*tecnica|eset":            "ContractDocument",
     "informe.*cumplimiento|balance":       "ContractDocument",
+    "informe.*supervision":                "ContractDocument",
     "acta(?!.*inicio|.*liquidacion)":      "MinutesDocument",
     "convenio|acuerdo":                    "Agreement"
   },
   "contract_type_prefixes": {
-    "CT":  "EPContract",
-    "CTI": "TechnicalEvaluationContract",
-    "CVD": "DelegationAgreement",
-    "CVM": "FrameworkAgreement"
+    "CT":   "EPContract",
+    "CTI":  "TechnicalEvaluationContract",
+    "CVD":  "DelegationAgreement",
+    "CVM":  "FrameworkAgreement",
+    "CVID": "InteradminAgreement",
+    "CVI":  "ResearchAgreement",
+    "CGIP": "InfoManagementContract",
+    "CTD":  "DelegationContract"
   }
 }
